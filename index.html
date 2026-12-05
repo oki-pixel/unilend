@@ -13,15 +13,15 @@
    COLOUR and TYPE: teal #0E9F9A / #14B8A6, coral #FF7A59 for actions, off-white #F7F9FA, slate #1F2937; Fredoka + Inter, PingFang / Noto Sans SC for Chinese.
    LAYOUT: app shell — top bar on desktop, tab bar on phones; explore = search+map, filters, results, requests. */
 :root{color-scheme:light dark;
---bg:light-dark(#F7F9FA,#0D1719);--card:light-dark(#fff,#142224);--ink:light-dark(#1F2937,#E5EEF0);--mute:light-dark(#566273,#9DB0B4);--line:light-dark(#E2E8EC,#24383B);
---teal:#0E9F9A;--teal2:#14B8A6;--tink:light-dark(#0A7C78,#3FD3C6);--soft:light-dark(#E2F5F3,#12302F);
+--bg:light-dark(#F5FBFA,#0D1719);--card:light-dark(#fff,#142224);--ink:light-dark(#1F2937,#E5EEF0);--mute:light-dark(#5E6B7A,#9DB0B4);--line:light-dark(#E4EEED,#24383B);
+--teal:#0E9F9A;--teal2:#14B8A6;--tink:light-dark(#0A7C78,#3FD3C6);--soft:light-dark(#E6F7F4,#12302F);--peach:light-dark(#FFF3EE,#2E1D17);
 --coral:#FF7A59;--cta:#E8603E;--csoft:light-dark(#FFEDE6,#3A2119);--cink:light-dark(#B8431F,#FF9C80);
 --u-college:#083F3D;--u-campus:#0B5F5C;--u-district:#5CC6D6;--u-open:#14B8A6;
---sh:0 1px 2px rgb(15 40 45/.06),0 10px 28px rgb(15 40 45/.08);--r:18px;
+--sh:0 1px 2px rgb(15 40 45/.04),0 12px 32px rgb(14 159 154/.09);--r:20px;
 --cjk:"PingFang SC","Hiragino Sans GB","Noto Sans SC","Microsoft YaHei"}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,var(--cjk),system-ui,sans-serif;overflow-x:clip;padding-bottom:84px}
+body{margin:0;background:radial-gradient(1000px 520px at 95% -8%,light-dark(#D9F4EF,#0F2A2A),transparent 62%),radial-gradient(760px 460px at -8% 28%,light-dark(#FFEEE6,#24170F),transparent 60%),radial-gradient(900px 600px at 50% 110%,light-dark(#E3F3FA,#0E2328),transparent 60%),var(--bg);background-attachment:fixed;color:var(--ink);font:16px/1.55 Inter,var(--cjk),system-ui,sans-serif;overflow-x:clip;padding-bottom:84px}
 h1,h2,h3,.brand b,.fd{font-family:Fredoka,Inter,var(--cjk),sans-serif;font-weight:600;line-height:1.1;text-wrap:balance;margin:0}
 h1{font-size:clamp(32px,4.4vw,50px)}h2{font-size:clamp(24px,3vw,32px)}h3{font-size:19px}
 p{margin:.4em 0 0}a{color:var(--tink)}small,.mute{color:var(--mute)}
@@ -61,10 +61,10 @@ button{cursor:pointer}
 .chip{display:inline-flex;align-items:center;gap:7px;min-height:38px;padding:6px 13px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);font-size:14px;font-weight:500}
 .chip.on{border-color:var(--teal);background:var(--soft);color:var(--tink)}
 .dot{width:11px;height:11px;border-radius:50%;flex:none;display:inline-block}
-.u-college{background:linear-gradient(155deg,#0B5F5C,#062F2E);color:#fff}
-.u-campus{background:linear-gradient(155deg,#0F7E79,#0B5F5C);color:#fff}
-.u-district{background:linear-gradient(155deg,#A3E4EC,#5CC6D6);color:#073A40}
-.u-open{background:linear-gradient(155deg,#33CDBC,#0E9F9A);color:#fff;box-shadow:inset 0 -6px 0 var(--coral)}
+.u-college{background:radial-gradient(circle at 30% 20%,#2BB3A9,#0B6E6A 58%,#0A5653);color:#fff}
+.u-campus{background:radial-gradient(circle at 30% 20%,#6FDCD1,#18AAA0 60%,#0E918B);color:#fff}
+.u-district{background:radial-gradient(circle at 30% 20%,#EEFBFD,#B4E9F0 55%,#8BD8E3);color:#0B4A52}
+.u-open{background:radial-gradient(circle at 30% 20%,#C6F3EC,#6FDBCC 55%,#33C3B3);color:#0B4A47;box-shadow:inset 0 -6px 0 var(--coral)}
 .badge{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:600;padding:4px 10px;border-radius:999px;white-space:nowrap}
 .b-ok{background:var(--soft);color:var(--tink)}.b-co{background:var(--csoft);color:var(--cink)}
 input[type=text],input[type=number],select,textarea{width:100%;min-height:44px;padding:10px 12px;border-radius:12px;border:1.5px solid var(--line);background:var(--card);font-size:16px}
@@ -97,6 +97,7 @@ label{font-weight:600;font-size:14px}
 .legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:12.5px;color:var(--mute);padding:8px 4px 0}
 .legend span{display:inline-flex;align-items:center;gap:6px}
 .eco{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:baseline;margin:10px 4px 0;padding:10px 12px;border-radius:12px;background:var(--soft);font-size:13.5px;color:var(--tink);padding-right:96px}
+.eco svg{width:18px!important;height:18px!important;flex:none}
 .eco b{font:600 20px Fredoka,var(--cjk),sans-serif}
 .otto{position:absolute;right:-6px;bottom:-14px;width:92px;filter:drop-shadow(0 6px 10px rgb(0 0 0/.15))}
 @media(prefers-reduced-motion:no-preference){.otto{animation:bob 3.2s ease-in-out infinite}@keyframes bob{50%{transform:translateY(-6px)}}}
@@ -115,7 +116,7 @@ label{font-weight:600;font-size:14px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:16px}
 .card{display:flex;flex-direction:column;text-align:left;padding:0;border:1px solid var(--line);border-radius:var(--r);background:var(--card);overflow:hidden;box-shadow:var(--sh);transition:transform .15s}
 .card:hover{transform:translateY(-3px)}
-.ph{position:relative;aspect-ratio:4/3;display:grid;place-items:center;width:100%;overflow:hidden}
+.ph{position:relative;aspect-ratio:4/3;display:grid;grid-template-columns:minmax(0,1fr);place-items:center;width:100%;overflow:hidden}
 .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .gl{width:44%;height:auto;opacity:.95}
 .ph .ub{position:absolute;left:10px;top:10px;font-size:11.5px;font-weight:600;background:rgb(0 0 0/.24);color:#fff;padding:3px 9px;border-radius:999px}
@@ -142,10 +143,10 @@ label{font-weight:600;font-size:14px}
 .sheet.sm{width:min(540px,100%)}
 .x{position:absolute;right:12px;top:12px;z-index:2;width:44px;height:44px;border-radius:50%;border:0;background:var(--card);font-size:24px;line-height:1;box-shadow:var(--sh)}
 .pd{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr)}
-.pd-ph{min-height:300px;display:grid;place-items:center;position:relative}
+.pd-ph{min-height:300px;height:min(560px,82vh);align-self:start;position:sticky;top:0;display:grid;grid-template-columns:minmax(0,1fr);place-items:center;overflow:hidden}
 .pd-ph .gl{width:40%}.pd-ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .pd-main{padding:24px clamp(16px,3vw,30px) 28px;display:grid;gap:16px;align-content:start}
-@media(max-width:760px){.pd{grid-template-columns:minmax(0,1fr)}.pd-ph{min-height:200px}}
+@media(max-width:760px){.pd{grid-template-columns:minmax(0,1fr)}.pd-ph{min-height:200px;height:220px;position:relative}}
 .pd-price{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:baseline;color:var(--mute);font-size:14px}
 .pd-price b{font:600 30px Fredoka,sans-serif;color:var(--ink)}
 .fair{padding:14px;border-radius:14px;background:var(--soft)}
@@ -255,7 +256,7 @@ label{font-weight:600;font-size:14px}
 .al .ic{width:38px;height:38px;border-radius:12px;display:grid;place-items:center;background:var(--soft);color:var(--tink)}
 .al .ic svg{width:20px;height:20px}
 /* pitch */
-.ptop{background:linear-gradient(140deg,#0B5F5C,#0E9F9A 60%,#14B8A6);color:#fff}
+.ptop{background:linear-gradient(140deg,#0B7A75,#14B8A6 60%,#45C6C4);color:#fff}
 .ptop .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:24px;align-items:center}
 .ptop p{color:#E0F7F5;font-size:18px;max-width:56ch}
 @media(max-width:760px){.ptop .wrap{grid-template-columns:minmax(0,1fr)}}
@@ -296,6 +297,51 @@ table.t{width:100%;border-collapse:collapse;font-size:15px;margin-top:16px;backg
 .toast{position:fixed;left:50%;bottom:96px;transform:translateX(-50%) translateY(20px);opacity:0;z-index:60;background:var(--ink);color:var(--bg);padding:11px 18px;border-radius:12px;font-weight:500;transition:.25s;pointer-events:none;max-width:90vw;text-align:center}
 .toast.on{opacity:1;transform:translateX(-50%)}
 .foot{text-align:center;font-size:13px;color:var(--mute);padding:26px 16px}
+/* polish + motion */
+.top{box-shadow:0 8px 24px rgb(14 159 154/.05)}
+.btn{transition:transform .15s,box-shadow .2s,background .2s;box-shadow:0 6px 16px rgb(232 96 62/.22)}
+.btn.sec,.btn.ghost{box-shadow:none}
+.btn:hover{transform:translateY(-1px)}.btn:active{transform:scale(.97)}
+.chip,.scope{transition:border-color .2s,background .2s,transform .15s}.scope:hover{transform:translateY(-2px)}
+.card{transition:transform .2s,box-shadow .2s}.card:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgb(14 159 154/.16)}
+.card .ph .gl{transition:transform .35s}.card:hover .ph .gl{transform:scale(1.08) rotate(-3deg)}
+.fav{position:absolute;right:10px;bottom:10px;width:36px;height:36px;border-radius:50%;display:grid;place-items:center;background:rgb(255 255 255/.94);color:#93A1AC;box-shadow:0 2px 8px rgb(0 0 0/.12);cursor:pointer;transition:transform .2s,color .2s}
+.fav svg{width:19px;height:19px}.fav.on{color:var(--coral)}.fav.on svg,.fav-btn.on svg{fill:var(--coral);color:var(--coral)}
+.fav:hover{transform:scale(1.1)}
+.fav-btn{flex:none}.fav-btn svg{width:18px;height:18px}.fav-btn.on{border-color:var(--coral);color:var(--cink)}
+.avail{position:absolute;left:10px;bottom:10px;font-size:11px;font-weight:700;background:rgb(255 255 255/.94);color:#0A7C78;padding:3px 8px;border-radius:999px}
+.banner{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;justify-content:space-between;padding:14px 16px;border-radius:16px;background:var(--peach);margin-bottom:16px;font-size:14.5px}
+.banner svg{width:20px;height:20px;flex:none;color:var(--cink)}
+.lockt{color:var(--cink)!important;font-weight:600}
+.steps4{display:flex;gap:6px}.steps4 i{flex:1;height:6px;border-radius:4px;background:var(--line);transition:background .3s}.steps4 i.on{background:var(--teal)}
+.avs{display:flex;gap:8px;flex-wrap:wrap}.avs button{width:40px;height:40px;border-radius:13px;border:3px solid transparent;box-shadow:0 0 0 1px var(--line)}.avs button.on{border-color:var(--ink)}
+.avatar{border-radius:22px;display:grid;place-items:center;color:#fff;font:600 28px Fredoka,var(--cjk),sans-serif;flex:none;text-decoration:none}
+.hav{width:44px;height:44px;border-radius:15px;font-size:18px}
+@media(max-width:900px){.hav{display:none}}
+.sim{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.sim .cb{padding:8px 10px}.sim .nm{font-size:13.5px}.sim .meta,.sim .avail,.sim .fav{display:none}
+.impact{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;text-align:center;font-size:13px}
+.impact div{padding:12px 6px;border-radius:14px;background:var(--soft)}.impact b{display:block;font:600 26px Fredoka,var(--cjk),sans-serif;color:var(--tink)}
+.conf{position:fixed;inset:0;pointer-events:none;z-index:70;overflow:hidden}
+.conf i{position:absolute;top:-14px;width:9px;height:14px;border-radius:3px}
+@media(prefers-reduced-motion:no-preference){
+ #view.enter>section{animation:rise .55s cubic-bezier(.2,.7,.2,1) both}
+ #view.enter>section:nth-child(2){animation-delay:.08s}#view.enter>section:nth-child(3){animation-delay:.16s}
+ .grid .card,#view.enter .wishes>*,#view.enter .kits>*,#view.enter .cards3>*{animation:rise .5s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(var(--i,0)*45ms)}
+ .ov:not([hidden]){animation:fade .2s both}.ov:not([hidden]) .sheet{animation:pop .38s cubic-bezier(.2,.8,.2,1.05) both}
+ .pin{transform-box:fill-box;transform-origin:center;animation:pulse 2.6s ease-in-out infinite}
+ .pin:nth-of-type(3n){animation-delay:.7s}.pin:nth-of-type(3n+1){animation-delay:1.4s}
+ .fav.pop{animation:heart .4s}
+ .conf i{animation:fall 1.7s cubic-bezier(.3,.6,.4,1) forwards}
+ .m:last-child{animation:rise .3s both}
+ .banner,.pick{animation:rise .4s both}
+ @keyframes rise{from{opacity:0;transform:translateY(16px)}}
+ @keyframes fade{from{opacity:0}}
+ @keyframes pop{from{opacity:0;transform:translateY(40px) scale(.97)}}
+ @keyframes pulse{50%{transform:scale(1.35)}}
+ @keyframes heart{40%{transform:scale(1.4)}}
+ @keyframes fall{to{transform:translate(var(--dx),105vh) rotate(var(--rot))}}
+}
 @media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:600}.stack td:empty{display:none}}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
@@ -318,7 +364,7 @@ const day=i=>{const d=new Date(T0);d.setDate(d.getDate()+i);return d};
 
 /* ---------- state ---------- */
 const S={lang:store.get('lang','en'),scope:store.get('scope','campus'),q:'',f:{max:60,dist:10,from:'',to:'',cats:[],hand:'any',minR:0,sort:'ai'},
- alias:store.get('alias','Teal Otter 42'),anon:store.get('anon',true),stay:store.get('stay',false),
+ alias:'',anon:true,stay:false,profile:null,favs:store.get('favs',[]),
  friends:store.get('friends',['Calm Owl 30','Quiet Panda 8']),rentals:[],active:null,arr:0,lv:112,prefill:'',
  tasks:[{id:'t1',e:'Power bank 20,000 mAh',z:'充电宝 20000 毫安时',from:'Coral Heron 3',dep:170,done:''}],
  wishes:[{who:'Swift Lynx 41',e:'Tripod for Friday evening',z:'周五晚上需要三脚架',max:8,u:'campus'},{who:'Coral Heron 3',e:'Air mattress for 2 nights (parents visiting)',z:'借气垫床两晚（父母来访）',max:15,u:'college'},{who:'Blue Fox 22',e:'Nintendo Switch for a weekend',z:'周末想借 Switch 游戏机',max:30,u:'district'},{who:'Wild Yak 2',e:'Hiking poles for Wutong Mountain',z:'爬梧桐山用的登山杖',max:6,u:'open'}],
@@ -353,11 +399,18 @@ fan:'<circle cx="32" cy="26" r="18"/><path d="M32 26l8-10M32 26l-12-2M32 26l4 12
 box:'<path d="M10 22l22-10 22 10v22L32 54 10 44z"/><path d="M10 22l22 10 22-10M32 32v22"/>'};
 const glyph=g=>`<svg class="gl" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${G[g]||G.box}</svg>`;
 const OTTO=`<svg viewBox="0 0 120 130" aria-hidden="true"><ellipse cx="60" cy="122" rx="36" ry="6" fill="rgb(0 0 0/.12)"/><path d="M28 120c-6-30 2-56 32-56s38 26 32 56z" fill="#C9784E"/><path d="M42 120c-2-20 4-38 18-38s20 18 18 38z" fill="#F4D3B5"/><circle cx="34" cy="26" r="9" fill="#C9784E"/><circle cx="86" cy="26" r="9" fill="#C9784E"/><circle cx="34" cy="26" r="4" fill="#8F4F2E"/><circle cx="86" cy="26" r="4" fill="#8F4F2E"/><ellipse cx="60" cy="44" rx="32" ry="28" fill="#C9784E"/><ellipse cx="60" cy="54" rx="20" ry="14" fill="#F4D3B5"/><circle cx="48" cy="40" r="4.2" fill="#1F2937"/><circle cx="72" cy="40" r="4.2" fill="#1F2937"/><circle cx="49.4" cy="38.6" r="1.4" fill="#fff"/><circle cx="73.4" cy="38.6" r="1.4" fill="#fff"/><ellipse cx="60" cy="49" rx="5" ry="3.6" fill="#1F2937"/><path d="M54 56q6 5 12 0" stroke="#1F2937" stroke-width="2.4" fill="none" stroke-linecap="round"/><path d="M40 52h-12M40 56l-11 3M80 52h12M80 56l11 3" stroke="#8F4F2E" stroke-width="1.6" stroke-linecap="round"/><path d="M34 70q26 12 52 0l-2 9q-24 10-48 0z" fill="#0E9F9A"/><path d="M76 74l6 18" stroke="#0B5F5C" stroke-width="7" stroke-linecap="round"/><rect x="38" y="86" width="30" height="24" rx="5" fill="#FF7A59"/><path d="M38 95h30" stroke="#fff" stroke-width="2.4"/><circle cx="53" cy="102" r="2.6" fill="#fff"/><ellipse cx="40" cy="96" rx="7" ry="6" fill="#C9784E"/><ellipse cx="68" cy="96" rx="7" ry="6" fill="#C9784E"/></svg>`;
-const IC={bell:'<path d="M6 17h12l-1.5-2V10a4.5 4.5 0 0 0-9 0v5z"/><path d="M10 20h4"/>',search:'<circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/>',bag:'<rect x="4" y="7" width="16" height="13" rx="2"/><path d="M9 7V4h6v3"/>',plus:'<path d="M12 5v14M5 12h14"/>',chat:'<path d="M4 5h16v11H9l-5 4z"/>',user:'<circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4.5-6 8-6s7 2 8 6"/>',leaf:'<path d="M5 19C5 9 11 5 20 5c0 9-4 15-14 15"/><path d="M5 19l8-8"/>',lock:'<rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/>',check:'<path d="M5 12l5 5 9-10"/>',hand:'<path d="M12 3v10M8 7l4-4 4 4M5 14h14v6H5z"/>'};
+const IC={heart:'<path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/>',bell:'<path d="M6 17h12l-1.5-2V10a4.5 4.5 0 0 0-9 0v5z"/><path d="M10 20h4"/>',search:'<circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/>',bag:'<rect x="4" y="7" width="16" height="13" rx="2"/><path d="M9 7V4h6v3"/>',plus:'<path d="M12 5v14M5 12h14"/>',chat:'<path d="M4 5h16v11H9l-5 4z"/>',user:'<circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4.5-6 8-6s7 2 8 6"/>',leaf:'<path d="M5 19C5 9 11 5 20 5c0 9-4 15-14 15"/><path d="M5 19l8-8"/>',lock:'<rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/>',check:'<path d="M5 12l5 5 9-10"/>',hand:'<path d="M12 3v10M8 7l4-4 4 4M5 14h14v6H5z"/>'};
 const ico=k=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${IC[k]}</svg>`;
 
 /* ---------- data (sample listings for the prototype) ---------- */
-const ME={college:'Shaw',name:'Alex Lin',nameZ:'林小雅'};
+const DEMO_PROFILE={name:'Alex Lin',nameZ:'林小雅',alias:'Teal Otter 42',anon:true,uni:'cuhksz',college:'Shaw',verified:true,email:'alexlin@link.cuhk.edu.cn',interests:['Electronics','Events'],color:'#14B8A6',stay:false,since:'Sep 2026'};
+const ME={};
+S.profile=store.get('profile',null)||JSON.parse(JSON.stringify(DEMO_PROFILE));
+const applyProfile=()=>{const p=S.profile;ME.name=p.name;ME.nameZ=p.nameZ||p.name;ME.college=p.uni==='cuhksz'?p.college:'';S.alias=p.alias;S.anon=p.anon;S.stay=p.stay};
+const saveProfile=()=>{store.set('profile',S.profile);applyProfile()};
+const ver=()=>!!S.profile.verified&&S.profile.uni==='cuhksz';
+const isFav=id=>S.favs.includes(+id);
+applyProfile();
 const COLZ={Shaw:'逸夫书院',Diligentia:'学勤书院',Harmonia:'祥波书院',Muse:'思廷书院'};
 const CATZ={Kitchen:'厨房',Electronics:'电子产品',Study:'学习',Dorm:'宿舍',Events:'活动',Sports:'运动',Outdoor:'户外',Music:'音乐',Travel:'旅行',Tools:'工具',Transport:'出行',Games:'游戏'};
 const UNI={college:{e:'My college',z:'我的书院',se:'Shaw College residents only',sz:'仅限逸夫书院住户',sw:'var(--u-college)'},
@@ -391,7 +444,7 @@ const ITEMS=[
 {id:90,n:'Steam iron',c:'Dorm',g:'box',u:'college',col:'Muse',km:.5,p:3,v:120,pp:3,size:'S',own:'x',r:4.6,rc:4,bk:[],rv:[]},
 {id:91,n:'Electric scooter',c:'Transport',g:'box',u:'college',col:'Harmonia',km:.6,p:20,v:1500,pp:5,size:'XL',own:'x',r:4.8,rc:9,bk:[],rv:[]},
 {id:92,n:'Hair dryer',c:'Dorm',g:'box',u:'college',col:'Diligentia',km:.5,p:3,v:150,pp:3,size:'S',own:'x',r:4.7,rc:10,bk:[],rv:[]}];
-const XY={3:[268,236],4:[398,236],5:[322,234],7:[490,212],9:[452,178],11:[262,192],17:[300,262],18:[412,270],30:[442,206],6:[170,212],8:[142,250],10:[228,112],16:[540,180],12:[52,282],14:[556,52]};
+const XY={3:[268,236],4:[398,236],5:[240,222],7:[490,212],9:[456,262],11:[262,192],17:[300,262],18:[412,270],30:[442,206],6:[170,212],8:[142,250],10:[228,112],16:[540,180],12:[52,282],14:[556,52]};
 const COLL={Shaw:[300,206],Diligentia:[356,256],Harmonia:[420,196],Muse:[470,244]};
 const sat=(6-T0.getDay()+7)%7, WE=[sat,sat+1];
 ITEMS.find(i=>i.id===3).bk=[sat+2,sat+3,sat+9,sat+10].filter(d=>d<14&&d!==sat-1);
@@ -411,11 +464,11 @@ const km=k=>k<1?Math.round(k*1000)+' m':k+' km';
 /* ---------- rules ---------- */
 const fair=it=>{const lo=Math.max(2,Math.round(it.v*.012)),hi=Math.max(lo+3,Math.round(it.v*.035));return{lo,hi,mid:Math.round((lo+hi)/2)}};
 const deposit=v=>Math.ceil(v*1.1/10)*10;
-const protect=it=>Math.max(1,Math.round(it.v*it.pp/100));
+const protect=(it,rent)=>{const mx=Math.max(1,Math.round(it.v*it.pp/100));return rent==null?mx:Math.min(mx,Math.max(2,Math.round(rent*.5)))};
 const late=p=>Math.ceil(p*1.5);
 function trust(){
  const done=S.rentals.filter(r=>r.st>=4&&!r.kit), clean=done.filter(r=>!r.dirty).length;
- const parts=[['Student ID verified','学生证已认证',20,20],['On-time returns','按时归还',Math.min(30,26+done.length*2),30],['Clean returns','完好归还',Math.min(30,22+clean*2),30],['Ratings from owners','车主评分',18,20]];
+ const parts=[['Student ID verified','学生证已认证',ver()?20:0,20],['On-time returns','按时归还',Math.min(30,26+done.length*2),30],['Clean returns','完好归还',Math.min(30,22+clean*2),30],['Ratings from owners','车主评分',18,20]];
  const score=parts.reduce((s,p)=>s+p[2],0);
  return{parts,score,tier:score>=85?'gold':score>=70?'silver':'bronze'};
 }
@@ -427,8 +480,9 @@ const checks=it=>it.bk.filter(d=>!it.bk.includes(d+1)).map(d=>d+1);
 const dstate=(it,i)=>it.bk.includes(i)?'bk':checks(it).includes(i)?'ck':'ok';
 const freeRange=(it,a,b)=>{for(let i=a;i<=b;i++)if(dstate(it,i)!=='ok')return false;return true};
 const stars=r=>'★★★★★'.slice(0,Math.round(r))+'☆☆☆☆☆'.slice(0,5-Math.round(r));
-const visible=it=>it.u==='college'?it.col===ME.college:true;
-const inScope=(it,s)=>it.u==='college'?it.col===ME.college:ORDER.indexOf(it.u)<=ORDER.indexOf(s);
+const visible=it=>it.u==='college'?(ver()&&it.col===ME.college):it.u==='campus'?ver():true;
+const inScope=(it,s)=>it.u==='college'?(ver()&&it.col===ME.college):(it.u==='campus'&&!ver())?false:ORDER.indexOf(it.u)<=ORDER.indexOf(s);
+const lockU=k=>(k==='college'||k==='campus')&&!ver();
 const ECO_BASE=1284;
 const ecoCount=()=>ECO_BASE+S.rentals.length;
 
@@ -440,8 +494,9 @@ S.notes=[{e:'Your power bank came back from Coral Heron 3. Check its condition w
 const ago=t=>{const m=Math.round((Date.now()-t)/6e4);return m<1?L('just now','刚刚'):m<60?L(m+' min ago',m+' 分钟前'):m<1440?L(Math.round(m/60)+' h ago',Math.round(m/60)+' 小时前'):L(Math.round(m/1440)+' d ago',Math.round(m/1440)+' 天前')};
 
 /* ---------- AI search (simulated in the prototype) ---------- */
-const SYN={cook:['kitchen','cooker','kettle','rice'],cooking:['kitchen','cooker'],food:['kitchen','cooker','fridge'],photo:['camera'],photos:['camera'],movie:['projector'],film:['projector'],camping:['tent'],camp:['tent'],hike:['tent','hiking'],party:['speaker','game','party'],interview:['suit'],formal:['suit'],exam:['calculator','exam'],exams:['calculator'],math:['calculator'],travel:['suitcase','travel'],trip:['suitcase','tent','camera'],ride:['bike'],bicycle:['bike'],music:['guitar','speaker'],study:['study','lamp','monitor','calculator'],screen:['monitor','projector'],cold:['fridge'],drinks:['fridge'],diy:['drill'],sport:['badminton','yoga','sport'],fitness:['yoga','sport'],light:['lamp'],dorm:['dorm','lamp','fridge','kettle','cooker'],phone:['power','charge'],charger:['power','battery']};
-const ZH={'相机':['camera'],'拍照':['camera'],'照片':['camera'],'旅行':['travel','trip','suitcase'],'旅游':['travel','trip'],'周末':['weekend'],'便宜':['cheap'],'附近':['near'],'电饭煲':['cooker','rice'],'做饭':['kitchen','cooker'],'煮饭':['cooker','rice'],'水壶':['kettle'],'面试':['interview','suit'],'西装':['suit'],'正装':['suit','formal'],'电影':['movie','projector'],'投影':['projector'],'露营':['camping','tent'],'帐篷':['tent'],'爬山':['hike','tent'],'徒步':['hike'],'考试':['exam','calculator'],'计算器':['calculator'],'自行车':['bike'],'单车':['bike'],'吉他':['guitar'],'音乐':['music'],'音箱':['speaker'],'派对':['party'],'聚会':['party','game'],'桌游':['game'],'行李箱':['suitcase'],'台灯':['lamp'],'显示器':['monitor'],'冰箱':['fridge'],'电钻':['drill'],'瑜伽':['yoga'],'羽毛球':['badminton'],'充电宝':['power','battery'],'风扇':['fan'],'学习':['study']};
+const SYN={cook:['kitchen','cooker','kettle','rice'],cooking:['kitchen','cooker'],food:['kitchen','cooker','fridge'],photo:['camera'],photos:['camera'],movie:['projector'],film:['projector'],camping:['tent'],camp:['tent'],hike:['tent','hiking'],party:['speaker','game','party'],interview:['suit'],formal:['suit'],exam:['calculator','exam'],exams:['calculator'],math:['calculator'],travel:['suitcase','travel'],trip:['suitcase','tent','camera'],ride:['bike'],bicycle:['bike'],music:['guitar','speaker'],study:['study','lamp','monitor','calculator'],screen:['monitor','projector'],cold:['fridge'],drinks:['fridge'],diy:['drill'],sport:['badminton','yoga','sport'],fitness:['yoga','sport'],light:['lamp'],dorm:['dorm','lamp','fridge','kettle','cooker'],phone:['power','charge'],charger:['power','battery'],vlog:['camera'],video:['camera'],gopro:['camera'],camcorder:['camera'],console:['game'],nintendo:['game'],switch:['game'],luggage:['suitcase'],tea:['kettle'],noodles:['kettle'],coffee:['kettle'],laptop:['monitor'],presentation:['projector'],karaoke:['speaker'],picnic:['speaker','game'],beach:['tent'],birthday:['speaker','game','party'],wedding:['suit'],gala:['suit'],graduation:['suit','camera'],gym:['yoga','badminton'],workout:['yoga'],shelf:['drill'],furniture:['drill'],moving:['drill','suitcase']};
+const ZH={'相机':['camera'],'拍照':['camera'],'照片':['camera'],'旅行':['travel','trip','suitcase'],'旅游':['travel','trip'],'周末':['weekend'],'便宜':['cheap'],'附近':['near'],'电饭煲':['cooker','rice'],'做饭':['kitchen','cooker'],'煮饭':['cooker','rice'],'水壶':['kettle'],'面试':['interview','suit'],'西装':['suit'],'正装':['suit','formal'],'电影':['movie','projector'],'投影':['projector'],'露营':['camping','tent'],'帐篷':['tent'],'爬山':['hike','tent'],'徒步':['hike'],'考试':['exam','calculator'],'计算器':['calculator'],'自行车':['bike'],'单车':['bike'],'吉他':['guitar'],'音乐':['music'],'音箱':['speaker'],'派对':['party'],'聚会':['party','game'],'桌游':['game'],'行李箱':['suitcase'],'台灯':['lamp'],'显示器':['monitor'],'冰箱':['fridge'],'电钻':['drill'],'瑜伽':['yoga'],'羽毛球':['badminton'],'充电宝':['power','battery'],'风扇':['fan'],'学习':['study'],'视频':['camera'],'游戏机':['game'],'游戏':['game'],'行李':['suitcase'],'搬家':['drill','suitcase'],'毕业':['graduation','suit','camera'],'健身':['fitness'],'唱歌':['karaoke'],'K歌':['karaoke'],'茶':['kettle'],'泡面':['kettle'],'生日':['party','speaker'],'野餐':['picnic'],'海边':['beach','tent']};
+const lev=(a,b)=>{if(Math.abs(a.length-b.length)>2)return 9;let p=Array.from({length:b.length+1},(_,j)=>j);for(let i=1;i<=a.length;i++){const c=[i];for(let j=1;j<=b.length;j++)c[j]=Math.min(p[j]+1,c[j-1]+1,p[j-1]+(a[i-1]===b[j-1]?0:1));p=c}return p[b.length]};
 const STOP=new Set('the and for with this that need want some something rent borrow from near nearby close cheap cheapest budget weekend tonight tomorrow please find best good item items thing things you can get one'.split(' '));
 function rank(list,q){
  let w=(q.toLowerCase().match(/[a-z0-9]+/g)||[]);
@@ -451,7 +506,7 @@ function rank(list,q){
  return list.map(it=>{
   const hay=(it.n+' '+it.c+' '+it.g+' '+(it.d||'')+' '+(it.tags||'')).toLowerCase();
   const hw=new Set(hay.match(/[a-z0-9]+/g));
-  const hits=[...terms].filter(t=>hw.has(t)||hw.has(t+'s')||(t.length>4&&[...hw].some(x=>x.startsWith(t)&&x.length-t.length<4)));
+  const hits=[...terms].filter(t=>hw.has(t)||hw.has(t+'s')||(t.length>4&&[...hw].some(x=>x.startsWith(t)&&x.length-t.length<4))||(t.length>=5&&[...hw].some(x=>x.length>=5&&lev(x,t)<=(t.length>=6?2:1))));
   const fr=fair(it), freeWE=freeRange(it,WE[0],WE[1]);
   let s=hits.length*10+it.r*2-it.km*(near?3:.7)+(it.p<=fr.hi?2:0)+(S.friends.includes(it.own)?1.5:0);
   if(cheap)s-=it.p/fr.hi*8; if(wk)s+=freeWE?6:-12;
@@ -462,7 +517,7 @@ function rank(list,q){
   if(wk)why.push(freeWE?L('free this weekend','本周末可租'):L('busy this weekend','本周末已被租'));
   why.push(it.p<=fr.hi?L('priced inside the AI fair range','价格在 AI 合理区间内'):L('above the AI fair range','高于 AI 合理区间'));
   if(S.friends.includes(it.own))why.push(L('lent by a friend','好友出租'));
-  return{it,s,hit:hits.length,why}}).filter(x=>!terms.size||x.hit).sort((a,b)=>b.s-a.s);
+  return{it,s,hit:hits.length,why}}).filter(x=>terms.size?x.hit:(cheap||near||wk)).sort((a,b)=>b.s-a.s);
 }
 
 /* ---------- shell: header + tab bar ---------- */
@@ -472,7 +527,7 @@ function drawTop(){
  $('#top').innerHTML=`<a class="brand" href="#explore" aria-label="UniLend"><svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#14B8A6"/><stop offset="1" stop-color="#0B5F5C"/></linearGradient></defs><rect width="40" height="40" rx="12" fill="url(#lg)"/><path d="M12 11v10.5a8 8 0 0 0 16 0V14" fill="none" stroke="#fff" stroke-width="4.4" stroke-linecap="round"/><path d="M23.5 15.5 28 10l4.5 5.5" fill="none" stroke="#FF7A59" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="31.5" r="2.6" fill="#FF7A59"/></svg><b>Uni<i>Lend</i></b></a>
  <span class="tag">${L('Borrow it. Use it. Loop it back.','借来用 · 用得好 · 还回去')}</span>
  <nav class="nav">${NAV.map(n=>`<a href="#${n[0]}" class="${k===n[0]?'on':''}">${L(n[1],n[2])}</a>`).join('')}</nav>
- <div class="tools"><a class="iconbtn" href="#alerts" aria-label="${L('Notifications','通知')}">${ico('bell')}${unread?`<span class="n">${unread}</span>`:''}</a>
+ <div class="tools"><a class="avatar hav" href="#profile" style="background:${S.profile.color}" aria-label="${L('Profile','我的')}">${esc(ini())}</a><a class="iconbtn" href="#alerts" aria-label="${L('Notifications','通知')}">${ico('bell')}${unread?`<span class="n">${unread}</span>`:''}</a>
  <button class="langbtn" data-act="lang" aria-label="${L('Switch to Chinese','切换到英文')}">${L('中文','EN')}</button>
  <a class="pitchbtn" href="#pitch">${L('Pitch','路演')}</a></div>`;
  $('#tabbar').innerHTML=NAV.map(n=>`<a href="#${n[0]}" class="${k===n[0]?'on':''}${n[0]==='lend'?' lend':''}"><span>${ico(n[3])}</span>${L(n[1]==='Rentals & chat'?'Rentals':n[1],n[2]==='租借与聊天'?'租借':n[2])}</a>`).join('');
@@ -490,15 +545,15 @@ function mapSVG(){
  const s=S.scope, sel=k=>s===k?' sel':'';
  const pins=ITEMS.filter(it=>visible(it)&&inScope(it,s)).map(it=>{
   let xy=XY[it.id];
-  if(it.u==='college'){const c=COLL[it.col],k=ITEMS.filter(x=>x.u==='college'&&x.col===it.col).indexOf(it),a=(k*60+30)*Math.PI/180;xy=[c[0]+Math.cos(a)*16,c[1]+Math.sin(a)*16]}
+  if(it.u==='college'){const c=COLL[it.col],k=ITEMS.filter(x=>x.u==='college'&&x.col===it.col).indexOf(it),a=(k*48)*Math.PI/180;xy=[c[0]+Math.cos(a)*16,c[1]+Math.sin(a)*16]}
   if(!xy)xy=it.u==='district'?[200,250]:it.u==='open'?[90,70]:[372+((it.id*37)%120)-60,214+((it.id*53)%50)-25];
   return `<circle class="pin" cx="${xy[0].toFixed(1)}" cy="${xy[1].toFixed(1)}" r="5.5" data-open="${it.id}"><title>${esc(nm(it))} · ¥${it.p}</title></circle>`}).join('');
- const colls=Object.entries(COLL).map(([n,[x,y]])=>`<g class="zone" data-scope="${n===ME.college?'college':'campus'}"><circle cx="${x}" cy="${y}" r="8" fill="${n===ME.college?'#fff':'rgb(255 255 255/.35)'}" class="${n===ME.college&&s==='college'?'zone sel':''}"/><text class="maplab" x="${x}" y="${y+25}" text-anchor="middle" fill="#fff" font-size="11.5">${L(n,COLZ[n])}${n===ME.college?L(' (you)','（你）'):''}</text></g>`).join('');
+ const colls=Object.entries(COLL).map(([n,[x,y]])=>`<g class="zone" data-scope="${n===ME.college?'college':'campus'}"><circle cx="${x}" cy="${y}" r="8" fill="${n===ME.college?'#fff':'rgb(255 255 255/.35)'}" class="${n===ME.college&&s==='college'?'zone sel':''}"/><text class="maplab" x="${x}" y="${y-14}" text-anchor="middle" fill="#fff" font-size="11.5">${L(n,COLZ[n])}${n===ME.college?L(' (you)','（你）'):''}</text></g>`).join('');
  return `<svg viewBox="0 0 600 340" role="img" aria-label="${L('Universe map','圈层地图')}">
  <rect class="zone${sel('open')}" data-scope="open" x="6" y="6" width="588" height="328" rx="26" fill="#14B8A6" fill-opacity=".22" stroke="#FF7A59" stroke-dasharray="8 6" stroke-width="2"/>
  <path d="M16 300 Q 120 250 200 290 T 380 300 T 590 270" stroke="#14B8A6" stroke-opacity=".35" stroke-width="10" fill="none"/>
- <ellipse class="zone${sel('district')}" data-scope="district" cx="330" cy="196" rx="236" ry="120" fill="#5CC6D6" fill-opacity=".85"/>
- <ellipse class="zone${sel('campus')}" data-scope="campus" cx="372" cy="214" rx="140" ry="76" fill="#0B5F5C"/>
+ <ellipse class="zone${sel('district')}" data-scope="district" cx="330" cy="196" rx="236" ry="120" fill="#A6E3EC"/>
+ <ellipse class="zone${sel('campus')}" data-scope="campus" cx="372" cy="214" rx="140" ry="76" fill="#17A59C"/>
  ${colls}
  <text class="maplab" x="26" y="38" fill="currentColor">${L('Open to everyone · Shenzhen','所有人可见 · 深圳')}</text>
  <text class="maplab" x="120" y="158" fill="#073A40">${L('Longgang district','龙岗区')}</text>
@@ -506,6 +561,7 @@ function mapSVG(){
  ${pins}</svg>`;
 }
 function vExplore(){
+ if(lockU(S.scope))S.scope='district';
  const f=S.f, cats=[...new Set(ITEMS.filter(visible).map(i=>i.c))];
  const dayOpts=Array.from({length:DAYS},(_,i)=>`<option value="${i}">${i===0?L('Today','今天'):dShort(i)}</option>`).join('');
  const egs=S.lang==='zh'?['周末旅行用的相机','附近便宜的电饭煲','面试穿的西装','电影之夜用的东西']:['camera for a weekend trip','cheap rice cooker nearby','suit for an interview','something for a movie night'];
@@ -514,14 +570,15 @@ function vExplore(){
  <div>
   <h1>${L('Borrow it. Use it. <span>Loop it back.</span>','借来用，用得好，<span>再还回去。</span>')}</h1>
   <p class="lede">${L('Rent what other students and neighbours already own. Pay safely, pick it up from a locker, return it the same way.','租用同学和邻居已有的物品。安全支付，在储物柜取件，用完原路归还。')}</p>
+  ${ver()?'':`<div class="banner" style="margin:16px 0 0">${ico('lock')}<span style="flex:1">${L('Verify your student ID to unlock the <b>Campus</b> and <b>College</b> universes.','认证学生身份，解锁<b>校园</b>和<b>书院</b>圈层。')}</span><button class="btn sec" data-act="verify">${L('Verify now','立即认证')}</button></div>`}
   <form class="ai" id="aiForm" role="search"><label class="sr" for="q">${L('Ask UniLend AI what you need','告诉 UniLend AI 你需要什么')}</label>
    <input id="q" type="text" autocomplete="off" placeholder="${L('Describe what you need, e.g. camera for a weekend trip','描述你的需求，例如：周末旅行用的相机')}" value="${esc(S.q)}">
    <button class="btn" type="submit">${L('Ask AI','问 AI')}</button></form>
   <div class="eg">${egs.map(e=>`<button type="button" data-eg="${e}">${e}</button>`).join('')}</div>
-  <div class="scopes" role="radiogroup" aria-label="${L('Choose your universe','选择圈层')}">${ORDER.map(k=>{const n=ITEMS.filter(it=>visible(it)&&inScope(it,k)).length;return `<button type="button" role="radio" aria-checked="${S.scope===k}" class="scope${S.scope===k?' on':''}" data-scope="${k}"><span class="sw" style="background:${UNI[k].sw}"></span><span><b>${uLab(k)}</b><small>${L(UNI[k].se,UNI[k].sz)} · ${n} ${L('items','件')}</small></span></button>`}).join('')}</div>
+  <div class="scopes" role="radiogroup" aria-label="${L('Choose your universe','选择圈层')}">${ORDER.map(k=>{const n=ITEMS.filter(it=>visible(it)&&inScope(it,k)).length;return `<button type="button" role="radio" aria-checked="${S.scope===k}" class="scope${S.scope===k?' on':''}" data-scope="${k}"><span class="sw" style="background:${UNI[k].sw}"></span><span><b>${uLab(k)}</b>${lockU(k)?`<small class="lockt">${L('Locked: verify student ID','已锁定：需认证学生证')}</small>`:`<small>${k==='college'&&ME.college?L(ME.college+' College residents only',(COLZ[ME.college]||'')+'住户专属'):L(UNI[k].se,UNI[k].sz)} · ${n} ${L('items','件')}</small>`}</span></button>`}).join('')}</div>
  </div>
  <div class="card0 mapcard" style="color:var(--tink)"><div id="map">${mapSVG()}</div>
-  <div class="legend"><span><i class="dot" style="background:var(--coral)"></i>${L('Item you can rent','可租物品')}</span><span>${L('Tap an area to switch universe','点击区域切换圈层')}</span><span>${L('Student ID verified: campus + college unlocked','学生证已认证：解锁校园和书院')}</span></div>
+  <div class="legend"><span><i class="dot" style="background:var(--coral)"></i>${L('Item you can rent','可租物品')}</span><span>${L('Tap an area to switch universe','点击区域切换圈层')}</span><span>${ver()?L('Student ID verified: campus + college unlocked','学生证已认证：解锁校园和书院'):L('Verify your student ID to unlock campus + college','认证学生证以解锁校园和书院')}</span></div>
   <div class="eco">${ico('leaf').replace('<svg','<svg width="18" height="18" style="align-self:center"')}<span><b>${ecoCount().toLocaleString()}</b> ${L('rentals this semester','本学期租借次数')}</span><span><b>≈ ${Math.round(ecoCount()/2).toLocaleString()}</b> ${L('new purchases avoided','次新购买被避免')}</span></div>
   <div class="otto">${OTTO}</div></div>
  </div>
@@ -546,20 +603,29 @@ function vExplore(){
  <section class="band alt"><div class="wrap"><div class="resbar" style="margin:0"><div style="margin-right:auto"><h2>${L('Requests near you','附近的求租')}</h2><p class="mute" style="margin-top:4px">${L('Can’t find it? Post a request and owners nearby get notified. Have it? Lend it and earn.','找不到？发布求租，附近的车主会收到通知。你有？出租赚钱。')}</p></div><button class="btn" data-act="wish">${L('Post a request','发布求租')}</button></div>
  <div class="wishes">${wishes.map(w=>`<div class="card0 wish${w.mine?' mine':''}"><b>${esc(L(w.e,w.z))}</b><small>${esc(w.mine?L('Your request','你的求租'):w.who)} · ${L('up to','最高')} ¥${w.max}/${L('day','天')} · ${esc(w.u==='college'?colN(ME.college):uLab(w.u))}</small>${w.mine?`<span class="badge b-ok">${w.matched?L('An owner replied: check notifications','有车主回复，请查看通知'):L('Waiting for owners','等待车主回应')}</span>`:`<button class="btn sec" data-canlend="${esc(L(w.e,w.z))}">${L('I can lend this','我可以出租')}</button>`}</div>`).join('')}</div></div></section>`;
 }
-const card=it=>`<button class="card" data-open="${it.id}" aria-label="${esc(nm(it))}, ¥${it.p}"><div class="ph u-${it.u}">${it.img?`<img src="${it.img}" alt="">`:glyph(it.g)}<span class="ub">${esc(uName(it))}</span>${S.friends.includes(it.own)?`<span class="fr">${L('Friend','好友')}</span>`:''}</div>
+const card=(it,i=0)=>`<button class="card" style="--i:${i}" data-open="${it.id}" aria-label="${esc(nm(it))}, ¥${it.p}"><div class="ph u-${it.u}">${it.img?`<img src="${it.img}" alt="">`:glyph(it.g)}<span class="ub">${esc(uName(it))}</span>${S.friends.includes(it.own)?`<span class="fr">${L('Friend','好友')}</span>`:''}${dstate(it,0)==='ok'&&it.own!=='@me'?`<span class="avail">${L('Available today','今天可租')}</span>`:''}<span class="fav${isFav(it.id)?' on':''}" data-fav="${it.id}" role="button" tabindex="0" aria-pressed="${isFav(it.id)}" aria-label="${L('Save','收藏')}">${ico('heart')}</span></div>
  <div class="cb"><b class="nm">${esc(nm(it))}</b><span class="meta">${km(it.km)} · ${hand(it)}</span><span class="pr"><span><b>¥${it.p}</b> /${L('day','天')}</span><span class="stars">★ ${it.r.toFixed(1)}</span></span></div></button>`;
 function drawResults(){
- let list=filtered(), ranked=null;
- if(S.q.trim()){ranked=rank(list,S.q);list=ranked.map(x=>x.it)}
- const f=S.f;
- if(f.sort==='price')list.sort((a,b)=>a.p-b.p);else if(f.sort==='dist')list.sort((a,b)=>a.km-b.km);else if(f.sort==='rating')list.sort((a,b)=>b.r-a.r);else if(!ranked)list.sort((a,b)=>(b.r*2-b.km)-(a.r*2-a.km));
- $('#count').textContent=L(list.length+' item'+(list.length===1?'':'s')+' · '+uLab(S.scope),list.length+' 件物品 · '+uLab(S.scope));
+ const f=S.f, q=S.q.trim(), likes=S.profile.interests||[];
+ let list=filtered(), ranked=null, fb=null;
+ if(q){ranked=rank(list,q);
+  if(!ranked.length){const wide=rank(ITEMS.filter(it=>visible(it)&&it.own!=='x'),q);
+   if(wide.length){ranked=wide;const need=Math.max(...wide.map(x=>x.it.u==='college'?0:ORDER.indexOf(x.it.u)));fb={t:'wide',s:ORDER[Math.max(need,ORDER.indexOf(S.scope))]}}
+   else{ranked=null;fb={t:'pop'}}}}
+ if(!q&&!list.length)fb={t:'filters'};
+ if(ranked)list=ranked.map(x=>x.it);
+ if(fb&&fb.t!=='wide')list=ITEMS.filter(it=>visible(it)&&inScope(it,S.scope)&&it.own!=='x').sort((a,b)=>b.r*Math.log(b.rc+2)-a.r*Math.log(a.rc+2)).slice(0,8);
+ if(f.sort==='price')list.sort((a,b)=>a.p-b.p);else if(f.sort==='dist')list.sort((a,b)=>a.km-b.km);else if(f.sort==='rating')list.sort((a,b)=>b.r-a.r);else if(!ranked&&!fb){const sc=x=>x.r*2-x.km+(likes.includes(x.c)?1.5:0);list.sort((a,b)=>sc(b)-sc(a))}
+ $('#count').textContent=fb&&fb.t!=='wide'?L('Otto’s picks · '+uLab(S.scope),'奥托推荐 · '+uLab(S.scope)):L(list.length+' item'+(list.length===1?'':'s')+' · '+uLab(fb?fb.s:S.scope),list.length+' 件物品 · '+uLab(fb?fb.s:S.scope));
  const top=ranked&&ranked[0];
- $('#pick').innerHTML=top?`<div class="pick"><div class="ph u-${top.it.u}">${top.it.img?`<img src="${top.it.img}" alt="">`:glyph(top.it.g)}</div><div><span class="badge b-co">${L('AI best match','AI 最佳匹配')}</span> <b>${esc(nm(top.it))}</b> · ¥${top.it.p}/${L('day','天')}<ul>${top.why.map(w=>`<li>${w}</li>`).join('')}</ul></div><button class="btn" data-open="${top.it.id}">${L('View','查看')}</button></div>`
-  :(S.q.trim()?`<div class="card0 empty">${OTTO}<b>${L('Otto couldn’t find a match in this universe.','奥托在这个圈层里没找到匹配的物品。')}</b><br>${L('Try a wider universe, or post a request so owners can offer it.','试试更大的圈层，或者发布求租让车主来提供。')}<br><br><button class="btn" data-act="wish" data-text="${esc(S.q)}">${L('Post a request','发布求租')}</button></div>`:'');
- $('#grid').innerHTML=list.map(card).join('')||(!S.q.trim()?`<div class="empty" style="grid-column:1/-1">${OTTO}<b>${L('Nothing matches these filters.','没有符合筛选条件的物品。')}</b><br>${L('Widen the distance or price.','放宽距离或价格试试。')}</div>`:'');
+ const banner=!fb?'':fb.t==='wide'?`<div class="banner"><span style="flex:1">${L('Nothing in <b>'+uLab(S.scope)+'</b> for “'+esc(q)+'”, so Otto looked further and found it in <b>'+uLab(fb.s)+'</b>.','在<b>'+uLab(S.scope)+'</b>里没有找到“'+esc(q)+'”，奥托扩大范围，在<b>'+uLab(fb.s)+'</b>找到了。')}</span><button class="btn sec" data-scope="${fb.s}">${L('Switch to ','切换到')}${uLab(fb.s)}</button></div>`
+  :fb.t==='pop'?`<div class="banner"><span style="flex:1">${L('No exact match for “'+esc(q)+'” yet. Here are the most popular items nearby, or post a request and owners will offer it.','暂时没有与“'+esc(q)+'”完全匹配的物品。以下是附近最受欢迎的物品，也可以发布求租让车主来提供。')}</span><button class="btn" data-act="wish" data-text="${esc(q)}">${L('Post a request','发布求租')}</button></div>`
+  :`<div class="banner"><span style="flex:1">${L('Nothing matches these filters, so here are popular items instead.','没有符合筛选条件的物品，先看看热门推荐。')}</span><button class="btn sec" data-act="reset">${L('Reset filters','重置筛选')}</button></div>`;
+ $('#pick').innerHTML=banner+(top?`<div class="pick"><div class="ph u-${top.it.u}">${top.it.img?`<img src="${top.it.img}" alt="">`:glyph(top.it.g)}</div><div><span class="badge b-co">${L('AI best match','AI 最佳匹配')}</span> <b>${esc(nm(top.it))}</b> · ¥${top.it.p}/${L('day','天')}<ul>${top.why.map(w=>`<li>${w}</li>`).join('')}</ul></div><button class="btn" data-open="${top.it.id}">${L('View','查看')}</button></div>`:'');
+ $('#grid').innerHTML=list.map(card).join('');
  const hidden=ITEMS.filter(it=>it.u==='college'&&!visible(it)).length;
- $('#hnote').textContent=L(hidden+' more items sit in other colleges’ universes: only their residents can see and rent them.','还有 '+hidden+' 件物品在其他书院的圈层里，只有该书院住户可以查看和租用。');
+ const locked=ITEMS.filter(it=>!visible(it)).length;
+ $('#hnote').textContent=ver()?L(hidden+' more items sit in other colleges’ universes: only their residents can see and rent them.','还有 '+hidden+' 件物品在其他书院的圈层里，只有该书院住户可以查看和租用。'):L(locked+' items are only visible to verified CUHK-Shenzhen students.','有 '+locked+' 件物品仅对认证的港中大（深圳）学生可见。');
  $('#map').innerHTML=mapSVG();
 }
 function bindExplore(){
@@ -590,10 +656,11 @@ function openItem(id){
  const fr=fair(it), pos=v=>Math.min(100,Math.max(0,(v/(fr.hi*1.5))*100)), tr=trust();
  const verdict=it.p<fr.lo?L('Below the fair range: a great deal.','低于合理区间：很划算。'):it.p<=fr.hi?L('Inside the fair range for this item.','在该物品的合理价格区间内。'):L('Above the fair range: the owner set a premium.','高于合理区间：车主定了溢价。');
  const mine=it.own==='@me';
+ const simL=ITEMS.filter(x=>x.id!==it.id&&visible(x)&&x.own!=='x'&&(x.c===it.c||x.g===it.g||x.u===it.u)).sort((a,b)=>(b.c===it.c)-(a.c===it.c)||b.r-a.r).slice(0,3);
  sheet(`<div class="pd"><div class="pd-ph u-${it.u}">${it.img?`<img src="${it.img}" alt="${esc(nm(it))}">`:glyph(it.g)}</div>
  <div class="pd-main">
   <div class="seg"><span class="badge b-ok">${esc(uName(it))}</span><span class="badge b-co">${hand(it)}</span>${it.v>1500?`<span class="badge b-ok">${L('High value: Silver trust or above','高价值：需银牌及以上信用')}</span>`:''}</div>
-  <h2>${esc(nm(it))}</h2>
+  <div style="display:flex;justify-content:space-between;gap:10px;align-items:flex-start"><h2>${esc(nm(it))}</h2><button class="btn ghost fav-btn${isFav(it.id)?' on':''}" data-fav="${it.id}" aria-pressed="${isFav(it.id)}">${ico('heart')} ${isFav(it.id)?L('Saved','已收藏'):L('Save','收藏')}</button></div>
   <p style="margin:0">${esc(ds(it))}</p>
   <div class="pd-price"><span><b>¥${it.p}</b> /${L('day','天')}</span><span class="stars">${stars(it.r)}</span><span>${it.r.toFixed(1)} · ${it.rc} ${L('rentals','次租借')}</span><span>${km(it.km)}</span></div>
   <div class="fair"><b>${L('AI fair price range','AI 合理价格区间')}: ¥${fr.lo}–${fr.hi} /${L('day','天')}</b>
@@ -601,7 +668,7 @@ function openItem(id){
    <small>${verdict} ${L('Based on second-hand value (¥'+it.v+'), category and demand.','依据二手价值（¥'+it.v+'）、类别和需求计算。')}</small></div>
   <table class="facts"><tbody>
    <tr><td>${L('Deposit, refundable','押金（可退）')}</td><td><b>¥${deposit(it.v)}</b><br><small>${L('110% of second-hand value. ','二手价值的 110%。')}${tr.tier==='gold'?L('Gold trust: frozen on your account, not charged.','金牌信用：仅冻结，不扣款。'):L('Held until the owner checks the return.','车主验收后退还。')}</small></td></tr>
-   <tr><td>${L('Protection (warranty)','保障（保修）')}</td><td><b>¥${protect(it)}</b><br><small>${L(it.pp+'% of item value (max 5%), covers accidental damage','物品价值的 '+it.pp+'%（最高 5%），覆盖意外损坏')}</small></td></tr>
+   <tr><td>${L('Protection (warranty)','保障（保修）')}</td><td><b>${L('Up to','最高')} ¥${protect(it)}</b><br><small>${L(it.pp+'% of item value (max 5%), never more than half the rent. Covers accidental damage.','物品价值的 '+it.pp+'%（最高 5%），且不超过租金的一半，覆盖意外损坏。')}</small></td></tr>
    <tr><td>${L('Cleaning fee','清洁费')}</td><td><b>${it.clean?'¥'+it.clean:L('None','无')}</b><br><small>${it.clean?L('Only if it comes back dirty','仅在归还时不干净才收取'):L('Return it in the same state','请按原样归还')}</small></td></tr>
    <tr><td>${L('Late return','逾期归还')}</td><td><b>¥${late(it.p)} ${L('per extra day','/ 每超一天')}</b><br><small>${L('Taken from the deposit','从押金中扣除')}</small></td></tr>
    ${it.buy?`<tr><td>${L('Rent-to-buy','租后可买')}</td><td><b>¥${it.buy}</b><br><small>${L('Like it? Buy it during your rental: the rent you paid counts toward the price.','喜欢就买下：租期内购买，已付租金可抵扣。')}</small></td></tr>`:''}
@@ -615,6 +682,7 @@ function openItem(id){
    <div class="calleg" style="margin-top:8px"><span><i style="background:var(--card)"></i>${L('Free','可租')}</span><span><i style="background:repeating-linear-gradient(135deg,var(--line) 0 3px,transparent 3px 6px)"></i>${L('Rented','已租')}</span><span><i style="background:var(--csoft)"></i>${L('Owner condition check','车主检查日')}</span><span><i style="background:var(--teal)"></i>${L('Your dates','你的日期')}</span></div></div>
   <div class="sum" id="sum"></div>
   <button class="btn" id="payBtn" data-act="pay" disabled>${mine?L('This is your listing','这是你的物品'):L('Choose dates to rent','请选择租借日期')}</button>
+  ${simL.length?`<div><h3>${L('Similar items','相似物品')}</h3><div class="sim" style="margin-top:8px">${simL.map(card).join('')}</div></div>`:''}
   <div><h3>${L('Reviews','评价')}</h3>${(it.rv||[]).map(([s,e,z,a])=>`<div class="rv"><span class="stars">${stars(s)}</span> <b>${esc(a)}</b><br>${esc(L(e,z))}</div>`).join('')||`<p class="mute">${L('No reviews yet.','暂无评价。')}</p>`}</div>
   <button class="btn ghost" data-act="report" data-what="${esc(nm(it))}">${L('Report a problem with this listing','举报此物品的问题')}</button>
  </div></div>`);
@@ -626,7 +694,7 @@ function drawCal(){
   return `<button type="button" class="${st!=='ok'?st:on?'sel':''}" ${st!=='ok'?'disabled':''} data-day="${i}" aria-pressed="${on}"><b>${day(i).getDate()}</b>${i===0?L('Today','今天'):wd(i)}${st==='ck'?'<br>'+L('check','检查'):''}</button>`}).join('');
  const s=$('#sum'),b=$('#payBtn'),tr=trust();
  if(sel.a===null){s.innerHTML=`<div><span>${L('No dates selected yet','尚未选择日期')}</span></div>`;return}
- const n=(sel.b??sel.a)-sel.a+1, rent=n*it.p, pr=sel.prot?protect(it):0, fe=fee(rent), dep=deposit(it.v), gold=tr.tier==='gold', tot=rent+pr+fe+(gold?0:dep);
+ const n=(sel.b??sel.a)-sel.a+1, rent=n*it.p, pr=sel.prot?protect(it,rent):0, fe=fee(rent), dep=deposit(it.v), gold=tr.tier==='gold', tot=rent+pr+fe+(gold?0:dep);
  s.innerHTML=`<div><span>${dShort(sel.a)} → ${dShort(sel.b??sel.a)} (${n} ${L(n>1?'days':'day','天')})</span></div>
  <div><span>${L('Rent','租金')} ¥${it.p} × ${n}</span><b>¥${rent}</b></div>
  <div><label style="font-weight:500;display:flex;gap:8px;align-items:center"><input type="checkbox" id="protChk" ${sel.prot?'checked':''} style="width:18px;height:18px;accent-color:var(--teal)"> ${L('Protection','保障')} (${it.pp}%)</label><b>¥${pr}</b></div>
@@ -638,7 +706,7 @@ function drawCal(){
  if(it.own!=='@me'){b.disabled=false;b.textContent=L('Pay ¥'+tot+' and unlock chat','支付 ¥'+tot+' 并开启聊天')}
 }
 function paySheet(){
- const it=ITEMS.find(x=>x.id===sel.id), n=(sel.b??sel.a)-sel.a+1, rent=n*it.p, gold=trust().tier==='gold', tot=rent+(sel.prot?protect(it):0)+fee(rent)+(gold?0:deposit(it.v));
+ const it=ITEMS.find(x=>x.id===sel.id), n=(sel.b??sel.a)-sel.a+1, rent=n*it.p, gold=trust().tier==='gold', tot=rent+(sel.prot?protect(it,rent):0)+fee(rent)+(gold?0:deposit(it.v));
  sheet(`<div class="pad"><h2>${L('Secure payment','安全支付')}</h2><p class="mute" style="margin:0">${esc(nm(it))} · ${n} ${L(n>1?'days':'day','天')} · ${L('deposit held by UniLend, not by the owner.','押金由 UniLend 托管，而不是车主。')}</p>
  <div class="pay" role="radiogroup">${[L('WeChat Pay','微信支付'),L('Alipay','支付宝'),L('Campus card','校园卡')].map((m,i)=>`<label><input type="radio" name="pm" ${i?'':'checked'}> ${m}</label>`).join('')}</div>
  <button class="btn" style="width:100%" data-act="confirm" data-total="${tot}">${L('Pay','支付')} ¥${tot}</button>
@@ -658,7 +726,7 @@ function confirmPay(){
  note('Reminder: return '+it.n+' by '+day(b).toLocaleDateString('en-GB',{day:'numeric',month:'short'})+' to avoid late fees.','提醒：请在 '+day(b).toLocaleDateString('zh-CN',{month:'short',day:'numeric'})+' 前归还「'+(it.nz||it.n)+'」，以免产生逾期费。','bell');
  location.hash='#rentals';
  setTimeout(()=>{r.msgs.push({w:'them',e:'Hi! Thanks for renting. Everything is checked and ready. Message me here if anything is unclear.',z:'你好！谢谢租用。物品已检查好，有任何问题在这里留言就行。'});if(location.hash==='#rentals')render()},1300);
- toast(L('Paid. Chat unlocked.','支付成功，聊天已开启。'));
+ confetti();toast(L('Paid. Chat unlocked.','支付成功，聊天已开启。'));
 }
 
 /* ---------- report ---------- */
@@ -754,7 +822,7 @@ function vLend(){
   <div class="row2"><div class="field"><label for="lV">${L('Second-hand value (¥)','二手价值（¥）')}</label><input id="lV" type="number" min="10" value="400"></div>
    <div class="field"><label for="lP">${L('Your price per day (¥)','你的日租价（¥）')}</label><input id="lP" type="number" min="1" value=""></div></div>
   <div class="field"><label for="lD">${L('Description','描述')}</label><textarea id="lD">${L('Comes with a strap and 1 pack of film (10 photos). Extra film not included.','附挂绳和一盒相纸（10 张），不含额外相纸。')}</textarea></div>
-  <div class="field"><span style="font-weight:600;font-size:14px">${L('Who can see it?','谁能看到？')}</span><div class="uopt">${ORDER.map(k=>`<label><input type="radio" name="lU" value="${k}" ${k==='campus'?'checked':''}><span style="width:16px;height:16px;border-radius:5px;flex:none;background:${UNI[k].sw}"></span>${k==='college'?colN(ME.college):uLab(k)}</label>`).join('')}</div></div>
+  <div class="field"><span style="font-weight:600;font-size:14px">${L('Who can see it?','谁能看到？')}</span><div class="uopt">${ORDER.map(k=>`<label${lockU(k)?' style="opacity:.45"':''}><input type="radio" name="lU" value="${k}" ${k===(ver()?'campus':'district')?'checked':''} ${lockU(k)?'disabled':''}><span style="width:16px;height:16px;border-radius:5px;flex:none;background:${UNI[k].sw}"></span>${k==='college'&&ME.college?colN(ME.college):uLab(k)}</label>`).join('')}</div></div>
   <div class="row2"><div class="field"><label for="lS">${L('Size','尺寸')}</label><select id="lS"><option value="S">${L('Small','小')}</option><option value="M">${L('Medium','中')}</option><option value="L">${L('Large','大')}</option><option value="XL">${L('Too big for a locker','放不进储物柜')}</option></select></div>
    <div class="field"><label for="lH">${L('Handover','交接方式')}</label><select id="lH"><option value="locker">${L('Locker','储物柜')}</option><option value="desk">${L('UniLend desk (library, launch phase)','UniLend 服务台（图书馆，试运营）')}</option><option value="meet">${L('Meet-up','面交')}</option></select></div></div>
   <div class="row2"><div class="field" id="meetF" hidden><label for="lM">${L('Meet-up spot','面交地点')}</label><input id="lM" type="text" placeholder="${L('e.g. Library main entrance','例如：图书馆正门')}"></div>
@@ -823,11 +891,13 @@ function bindKits(){$('#kA').onchange=e=>{S.arr=+e.target.value;render()};$('#kL
 /* ---------- profile ---------- */
 const ADJ=['Teal','Coral','Quiet','Swift','Sunny','Mint','Velvet','Calm','Paper','Neon'],ANI=['Otter','Heron','Panda','Lynx','Crane','Fox','Owl','Gecko','Tiger','Yak'];
 function vProfile(){
- const mine=ITEMS.filter(i=>i.own==='@me'), tr=trust(), earnMax=Math.max(1,...mine.map(i=>i.earn||0)), earnTot=mine.reduce((s,i)=>s+(i.earn||0),0);
+ const mine=ITEMS.filter(i=>i.own==='@me'), tr=trust(), done=12+S.rentals.filter(r=>r.st>=4&&!r.kit).length, lent=mine.reduce((s,i)=>s+i.rc,0), favs=ITEMS.filter(i=>isFav(i.id)), P=S.profile, earnMax=Math.max(1,...mine.map(i=>i.earn||0)), earnTot=mine.reduce((s,i)=>s+(i.earn||0),0);
  const perks={gold:[['Deposit only frozen, never charged','押金仅冻结，不扣款'],['Service fee 3% instead of 5%','服务费 3%（原 5%）'],['High-value items unlocked','解锁高价值物品']],silver:[['High-value items unlocked','解锁高价值物品'],['Faster deposit release','押金更快退还']],bronze:[['Complete clean, on-time rentals to level up','按时完好归还即可升级']]}[tr.tier];
  return `<section class="band"><div class="wrap"><h1>${L('Profile','我的')}</h1></div><div class="prof">
  <div style="display:grid;gap:16px">
- <div class="card0 pcard"><div style="display:flex;gap:14px;align-items:center"><div class="av u-campus">${OTTO.replace('<svg','<svg width="58"')}</div><div><h2 style="font-size:24px">${esc(myName())}</h2><small>${S.anon?L('Anonymous alias shown to others','向他人显示匿名昵称'):L('Real name shown to others','向他人显示真实姓名')}</small></div></div>
+ <div class="card0 pcard"><div style="display:flex;gap:14px;align-items:center"><div class="avatar" style="width:72px;height:72px;background:${P.color}">${esc(ini())}</div><div><h2 style="font-size:24px">${esc(myName())}</h2><small>${uniLine()}${P.since?' · '+L('member since ','加入于 ')+esc(P.since):''}<br>${S.anon?L('Anonymous alias shown to others','向他人显示匿名昵称'):L('Real name shown to others','向他人显示真实姓名')}</small></div></div>
+  ${(P.interests||[]).length?`<div class="seg">${P.interests.map(c=>`<span class="chip on" style="min-height:32px">${cat(c)}</span>`).join('')}</div>`:''}
+  <div class="seg"><button class="btn sec" data-act="editprofile">${L('Edit profile','编辑资料')}</button><button class="btn ghost" data-act="newprofile">${L('Create a new profile','创建新资料')}</button></div>
   <label class="switch">${L('Anonymous mode','匿名模式')}<input type="checkbox" id="anon" ${S.anon?'checked':''}></label>
   <button class="btn sec" data-act="shuffle">${L('Shuffle my alias','随机换个昵称')}</button>
   <div class="li"><span>${L('Rating as renter','作为租客的评分')}</span><b class="stars">★ 4.9 <small>(12)</small></b></div><div class="li"><span>${L('Rating as owner','作为车主的评分')}</span><b class="stars">★ 4.8 <small>(7)</small></b></div></div>
@@ -836,11 +906,13 @@ function vProfile(){
   <div>${tr.parts.map(p=>`<div class="hbar"><span>${L(p[0],p[1])}</span><span class="tr"><i style="width:${p[2]/p[3]*100}%"></i></span><b>${p[2]}/${p[3]}</b></div>`).join('')}</div></div>
   <div><b>${L('Your perks','你的权益')}</b><ul style="margin:6px 0 0;padding-left:18px">${perks.map(p=>`<li>${L(p[0],p[1])}</li>`).join('')}</ul></div>
   <small>${L('The deposit always stays above the second-hand value. Trust changes how it is held, never the amount.','押金始终高于二手价值。信用只改变押金的处理方式，不改变金额。')}</small></div>
- <div class="card0 pcard"><div style="display:flex;justify-content:space-between;align-items:center;gap:8px"><h3>${L('Student ID','学生证')}</h3><span class="badge b-ok">✓ ${L('Verified','已认证')}</span></div>
-  <p style="margin:0">${L('CUHK-Shenzhen · Shaw College. Unlocks the <b>Campus</b> and <b>Shaw College</b> universes. Your ID is never shown to other users.','港中大（深圳）· 逸夫书院。解锁<b>校园</b>和<b>逸夫书院</b>圈层。你的证件信息不会显示给其他用户。')}</p>
+ <div class="card0 pcard"><div style="display:flex;justify-content:space-between;align-items:center;gap:8px"><h3>${L('Student ID','学生证')}</h3>${ver()?`<span class="badge b-ok">✓ ${L('Verified','已认证')}</span>`:`<span class="badge b-co">${L('Not verified','未认证')}</span>`}</div>
+  <p style="margin:0">${ver()?L('CUHK-Shenzhen · '+ME.college+' College. Unlocks the <b>Campus</b> and <b>'+ME.college+' College</b> universes. Your ID is never shown to other users.','港中大（深圳）· '+(COLZ[ME.college]||'')+'。解锁<b>校园</b>和<b>'+(COLZ[ME.college]||'')+'</b>圈层。你的证件信息不会显示给其他用户。'):P.uni==='cuhksz'?L('Campus and college universes stay locked until you verify with your student email.','用学生邮箱认证前，校园和书院圈层保持锁定。'):L('Not a CUHK-Shenzhen student: you rent and lend in the Longgang district and Open universes.','非港中大（深圳）学生：你可以在龙岗区和全城圈层租借和出租。')}</p>${!ver()&&P.uni==='cuhksz'?`<button class="btn" data-act="verify">${L('Verify now','立即认证')}</button>`:''}
   <label class="switch">${L('Short-stay mode (exchange student)','短期入住模式（交换生）')}<input type="checkbox" id="stay" ${S.stay?'checked':''}></label>${S.stay?`<a class="btn" href="#kits">${L('See arrival kits','查看到达用品包')}</a>`:''}</div>
  </div>
  <div style="display:grid;gap:16px">
+ <div class="card0 pcard"><h3>${L('Your impact','你的影响')}</h3><div class="impact"><div><b>${done}</b>${L('rentals','次租借')}</div><div><b>${lent}</b>${L('times lent','次出租')}</div><div><b>≈ ${Math.round((done+lent)/2)}</b>${L('purchases avoided','次购买被避免')}</div></div><small>${L('Estimate: half of rentals replace a purchase.','估算：一半的租借替代了一次购买。')}</small></div>
+ <div class="card0 pcard"><h3>${L('Saved items','收藏')}</h3>${favs.map(i=>`<div class="li"><span>${esc(nm(i))}<br><small>¥${i.p}/${L('day','天')} · ${esc(uName(i))}</small></span><button class="btn ghost" data-open="${i.id}">${L('View','查看')}</button></div>`).join('')||`<p class="mute" style="margin:0">${L('Tap the heart on any item to save it here.','点击物品上的爱心即可收藏到这里。')}</p>`}</div>
  <div class="card0 pcard"><div style="display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap"><h3>${L('Earnings this month','本月收入')}</h3><span class="big">¥${earnTot}</span></div>
   ${mine.map(i=>`<div class="hbar co"><span>${esc(nm(i))}</span><span class="tr"><i style="width:${(i.earn||0)/earnMax*100}%"></i></span><b>¥${i.earn||0}</b></div>`).join('')}
   <small>${L('After the 8% commission. Paid out to your wallet every Monday. Sample figures.','已扣除 8% 佣金。每周一转入钱包。示例数据。')}</small></div>
@@ -853,8 +925,8 @@ function vProfile(){
  </div></div></section>`;
 }
 function bindProfile(){
- $('#anon').onchange=e=>{S.anon=e.target.checked;store.set('anon',S.anon);render()};
- $('#stay').onchange=e=>{S.stay=e.target.checked;store.set('stay',S.stay);render()};
+ $('#anon').onchange=e=>{S.profile.anon=e.target.checked;saveProfile();render()};
+ $('#stay').onchange=e=>{S.profile.stay=e.target.checked;saveProfile();render()};
  $('#addF').onsubmit=e=>{e.preventDefault();const v=$('#fc').value.trim();if(!v)return;if(!S.friends.includes(v))S.friends.push(v);store.set('friends',S.friends);toast(L('Friend request sent to ','好友请求已发送给 ')+v);render()};
 }
 
@@ -892,7 +964,7 @@ function vPitch(){
  <section class="band alt" id="how"><div class="sec"><h2>${L('How one rental works','一次租借的流程')}</h2><div class="flow">
  ${[['Search','搜索','AI ranks items by need, price, distance, dates','AI 按需求、价格、距离、日期排序'],['Pay','支付','Rent + fee + deposit held by UniLend','租金 + 服务费 + 押金由 UniLend 托管'],['Chat unlocks','开启聊天','Locker number and code sent','发送柜号和取件码'],['Pick up','取件','Photo at the locker, then use it','在储物柜拍照，然后使用'],['Return','归还','Same state, same locker, return photo','原样放回原柜，拍归还照片'],['Owner check','车主验收','Within 24 h, then deposit back and both sides rate','24 小时内验收，退还押金，双方互评']].map(x=>`<div><b>${L(x[0],x[1])}</b>${L(x[2],x[3])}</div>`).join('')}</div></div></section>
  <section class="band" id="rules"><div class="sec"><h2>${L('Rules that keep it fair','保证公平的规则')}</h2><table class="t stack"><thead><tr><th>${L('Rule','规则')}</th><th>${L('How it works','如何运作')}</th><th>${L('Why','原因')}</th></tr></thead><tbody>
- ${[['Deposit','押金','110% of the second-hand value, refunded after the check','二手价值的 110%，验收后退还','Returning is always worth more than keeping','归还永远比私吞划算'],['Protection (warranty)','保障（保修）','3–5% of item value, paid by the renter','物品价值的 3–5%，由租客支付','Accidental damage is covered without arguments','意外损坏有保障，无需争执'],['Cleaning fee','清洁费','Set by the owner, charged only if returned dirty','车主设定，仅在归还不干净时收取','Same state in, same state out','怎么借来，怎么还回去'],['Late fee','逾期费','1.5× the daily price per extra day, from the deposit','每超一天收 1.5 倍日租价，从押金中扣','Owners can trust the timetable','车主可以信任时间表'],['Owner duty','车主责任','Check the item within 24 h after each rental','每次租借后 24 小时内检查物品','Problems are caught before the next renter','在下一位租客之前发现问题'],['Big items','大件物品','Meet-up instead of locker, written on the product page','面交而非储物柜，在物品页注明','No surprises at pickup','取件时不会有意外'],['Reports','举报','Any listing, rental or user, answered within 24 h; deposit frozen meanwhile','任何物品、租借或用户均可举报，24 小时内回复，期间冻结押金','Trust and safety','信任与安全'],['Profiles','个人资料','Anonymous aliases by default, friends, ratings both ways, trust score','默认匿名昵称、好友、双向评分、信用分','Privacy with accountability','既保护隐私，又可追责']].map(r=>`<tr><td><b>${L(r[0],r[1])}</b></td><td>${L(r[2],r[3])}</td><td>${L(r[4],r[5])}</td></tr>`).join('')}</tbody></table></div></section>
+ ${[['Deposit','押金','110% of the second-hand value, refunded after the check','二手价值的 110%，验收后退还','Returning is always worth more than keeping','归还永远比私吞划算'],['Protection (warranty)','保障（保修）','3–5% of item value, never more than half the rent, paid by the renter','物品价值的 3–5%，且不超过租金的一半，由租客支付','Accidental damage is covered without arguments','意外损坏有保障，无需争执'],['Cleaning fee','清洁费','Set by the owner, charged only if returned dirty','车主设定，仅在归还不干净时收取','Same state in, same state out','怎么借来，怎么还回去'],['Late fee','逾期费','1.5× the daily price per extra day, from the deposit','每超一天收 1.5 倍日租价，从押金中扣','Owners can trust the timetable','车主可以信任时间表'],['Owner duty','车主责任','Check the item within 24 h after each rental','每次租借后 24 小时内检查物品','Problems are caught before the next renter','在下一位租客之前发现问题'],['Big items','大件物品','Meet-up instead of locker, written on the product page','面交而非储物柜，在物品页注明','No surprises at pickup','取件时不会有意外'],['Reports','举报','Any listing, rental or user, answered within 24 h; deposit frozen meanwhile','任何物品、租借或用户均可举报，24 小时内回复，期间冻结押金','Trust and safety','信任与安全'],['Profiles','个人资料','Anonymous aliases by default, friends, ratings both ways, trust score','默认匿名昵称、好友、双向评分、信用分','Privacy with accountability','既保护隐私，又可追责']].map(r=>`<tr><td><b>${L(r[0],r[1])}</b></td><td>${L(r[2],r[3])}</td><td>${L(r[4],r[5])}</td></tr>`).join('')}</tbody></table></div></section>
  <section class="band alt" id="compete"><div class="sec"><h2>${L('Why not the alternatives?','为什么不用现有方式？')}</h2><p>${L('How students get things today, compared on what matters for short-term use.','学生现在获取物品的方式，按短期使用的关键因素对比。')}</p>
  <table class="t stack"><thead><tr><th>${L('Option','方式')}</th><th>${L('Rent instead of buy','租而不买')}</th><th>${L('Deposit + protection','押金 + 保障')}</th><th>${L('Trusted community','可信社群')}</th><th>${L('Easy handover','交接方便')}</th></tr></thead><tbody>
  ${[['Buy new','买新的','No','否','—','—','—','—','Delivery','快递'],['Second-hand apps (e.g. Xianyu)','二手平台（如闲鱼）','Mainly buy and sell','以买卖为主','Varies','视情况','City-wide strangers','全城陌生人','Meet-up or shipping','面交或快递'],['WeChat groups','微信群','Sometimes','有时','No','无','Partly, via group admins','部分，靠群管理','Arranged by hand','需自行约定'],['Rental businesses','租赁商家','Yes','是','Set by the business','由商家决定','Business, not peers','商家而非同学','Shop or delivery','门店或配送']].map(r=>`<tr><td><b>${L(r[0],r[1])}</b></td><td>${L(r[2],r[3])}</td><td>${L(r[4],r[5])}</td><td>${L(r[6],r[7])}</td><td>${L(r[8],r[9])}</td></tr>`).join('')}
@@ -945,10 +1017,72 @@ function bindPitch(){
  calcOut();
 }
 
+/* ---------- profile wizard, reset, confetti ---------- */
+const randAlias=()=>ADJ[Math.floor(Math.random()*ADJ.length)]+' '+ANI[Math.floor(Math.random()*ANI.length)]+' '+Math.floor(Math.random()*90+10);
+const ini=()=>(myName().trim().charAt(0)||'?').toUpperCase();
+const uniLine=()=>{const p=S.profile;return p.uni==='cuhksz'?L('CUHK-Shenzhen','港中大（深圳）')+(p.college?' · '+colN(p.college):''):p.uni==='other'?L('Another university','其他大学'):L('Neighbour','附近居民')};
+const COLORS=['#14B8A6','#0B6E6A','#FF7A59','#5CC6D6','#F4A261','#2A9D8F'];
+let W=null,WS=0;
+function joinSheet(mode,step=0){
+ W=mode==='new'?{name:'',alias:randAlias(),anon:true,uni:'cuhksz',college:'Shaw',verified:false,email:'',interests:[],color:COLORS[0],stay:false}:JSON.parse(JSON.stringify(S.profile));
+ W.mode=mode;W.code=null;WS=step;sheet('<div class="pad" id="wiz"></div>',true);wiz();
+}
+function wiz(){
+ const el=$('#wiz');if(!el)return;
+ const shown=(W.anon?W.alias:W.name)||'?', initial=(shown.trim().charAt(0)||'?').toUpperCase();
+ let body='';
+ if(WS===0)body=`<h2>${W.mode==='new'?L('Create your profile','创建个人资料'):L('Edit your profile','编辑个人资料')}</h2>
+  <div style="display:flex;gap:14px;align-items:center;flex-wrap:wrap"><div class="avatar" id="wAv" style="width:64px;height:64px;background:${W.color}">${esc(initial)}</div><div class="avs" role="radiogroup" aria-label="${L('Avatar colour','头像颜色')}">${COLORS.map(c=>`<button type="button" role="radio" aria-checked="${W.color===c}" class="${W.color===c?'on':''}" style="background:${c}" data-wcolor="${c}" aria-label="${c}"></button>`).join('')}</div></div>
+  <div class="field"><label for="wName">${L('Your name','你的姓名')}</label><input id="wName" type="text" autocomplete="name" value="${esc(W.name)}" placeholder="${L('e.g. Lina Wang','例如：王丽娜')}"></div>
+  <label class="switch">${L('Show an anonymous alias instead of my name','向他人显示匿名昵称而非真实姓名')}<input type="checkbox" id="wAnon" ${W.anon?'checked':''}></label>
+  <div class="li"><span>${L('Your alias','你的昵称')}: <b>${esc(W.alias)}</b></span><button type="button" class="btn ghost" data-wact="shuffle">${L('Shuffle','换一个')}</button></div>`;
+ if(WS===1)body=`<h2>${L('Where do you study?','你在哪里读书？')}</h2>
+  <div class="pay">${[['cuhksz','CUHK-Shenzhen','香港中文大学（深圳）'],['other','Another university','其他大学'],['none','Not a student (neighbour)','非学生（附近居民）']].map(([k,e,z])=>`<label><input type="radio" name="wUni" value="${k}" ${W.uni===k?'checked':''}> ${L(e,z)}</label>`).join('')}</div>
+  ${W.uni==='cuhksz'?`<div class="field"><label for="wCol">${L('Your college','你的书院')}</label><select id="wCol">${Object.keys(COLL).map(c=>`<option value="${c}" ${W.college===c?'selected':''}>${colN(c)}</option>`).join('')}</select></div>`:''}
+  <p class="mute" style="margin:0;font-size:14px">${W.uni==='cuhksz'?L('Verified CUHK-Shenzhen students rent in all four universes: college, campus, district and open.','认证后的港中大（深圳）学生可在书院、校园、龙岗区和全城四个圈层租借。'):L('You can rent and lend in the Longgang district and Open to everyone universes.','你可以在龙岗区和所有人可见两个圈层租借和出租。')}</p>`;
+ if(WS===2)body=W.uni!=='cuhksz'?`<h2>${L('Verification','身份认证')}</h2><p style="margin:0">${L('No student ID needed for the district and open universes. Your phone number is checked at your first payment.','龙岗区和全城圈层无需学生证。首次付款时会验证手机号。')}</p>`
+  :W.verified?`<h2>${L('Student ID verified','学生证已认证')}</h2><div class="banner" style="background:var(--soft)"><span class="badge b-ok">✓ ${L('Verified','已认证')}</span><span style="flex:1">${esc(W.email)}</span></div>`
+  :`<h2>${L('Verify your student ID','认证学生身份')}</h2><p class="mute" style="margin:0">${L('We send a code to your CUHK-Shenzhen email. Other users never see it.','我们会向你的港中大（深圳）邮箱发送验证码，其他用户看不到你的邮箱。')}</p>
+  <div class="field"><label for="wMail">${L('Student email','学生邮箱')}</label><input id="wMail" type="text" inputmode="email" autocomplete="email" value="${esc(W.email)}" placeholder="name@link.cuhk.edu.cn"></div>
+  ${W.code?`<div class="field"><label for="wCode">${L('6-digit code','6 位验证码')}</label><input id="wCode" type="text" inputmode="numeric" maxlength="6" autocomplete="one-time-code"><small>${L('Demo: your code is ','演示：验证码为 ')}<b>${W.code}</b></small></div><button type="button" class="btn" data-wact="check">${L('Verify','验证')}</button>`:`<button type="button" class="btn sec" data-wact="send">${L('Send code','发送验证码')}</button>`}
+  <small>${L('You can skip this and verify later. Campus and college stay locked until then.','可以跳过，稍后再认证。在此之前校园和书院圈层保持锁定。')}</small>`;
+ if(WS===3)body=`<h2>${L('What are you into?','你对什么感兴趣？')}</h2><p class="mute" style="margin:0">${L('We show these first when you explore.','浏览时会优先展示这些类别。')}</p>
+  <div class="seg">${Object.keys(CATZ).map(c=>`<button type="button" class="chip${W.interests.includes(c)?' on':''}" data-wint="${c}">${cat(c)}</button>`).join('')}</div>
+  <label class="switch">${L('I’m an exchange or short-stay student','我是交换生 / 短期学生')}<input type="checkbox" id="wStay" ${W.stay?'checked':''}></label>`;
+ const nextLabel=WS===3?(W.mode==='new'?L('Create profile','创建资料'):L('Save changes','保存')):(WS===2&&W.uni==='cuhksz'&&!W.verified)?L('Skip for now','暂时跳过'):L('Next','下一步');
+ el.innerHTML=`<div class="steps4" aria-label="${L('Step','步骤')} ${WS+1}/4">${[0,1,2,3].map(i=>`<i class="${i<=WS?'on':''}"></i>`).join('')}</div>${body}
+  <div style="display:flex;gap:8px;justify-content:space-between">${WS?`<button type="button" class="btn ghost" data-wact="back">${L('Back','上一步')}</button>`:'<span></span>'}<button type="button" class="btn" data-wact="${WS===3?'finish':'next'}">${nextLabel}</button></div>`;
+ const wn=$('#wName');if(wn)wn.oninput=()=>{W.name=wn.value;if(!W.anon)$('#wAv').textContent=(W.name.trim().charAt(0)||'?').toUpperCase()};
+ const wa=$('#wAnon');if(wa)wa.onchange=()=>{W.anon=wa.checked;wiz()};
+ $$('input[name=wUni]').forEach(x=>x.onchange=()=>{W.uni=x.value;if(W.uni!=='cuhksz')W.verified=false;wiz()});
+ const wc=$('#wCol');if(wc)wc.onchange=()=>{W.college=wc.value};
+ const wm=$('#wMail');if(wm)wm.oninput=()=>{W.email=wm.value.trim()};
+ const ws=$('#wStay');if(ws)ws.onchange=()=>{W.stay=ws.checked};
+}
+function wizAct(a){
+ if(a==='shuffle'){W.alias=randAlias();wiz();return}
+ if(a==='back'){WS=Math.max(0,WS-1);wiz();return}
+ if(a==='next'){if(WS===0&&!W.name.trim()){toast(L('Please enter your name','请填写姓名'));$('#wName').focus();return}WS++;wiz();return}
+ if(a==='send'){if(!/^[^@\s]+@(link\.)?cuhk\.edu\.cn$/i.test(W.email)){toast(L('Use your CUHK-Shenzhen email, e.g. name@link.cuhk.edu.cn','请使用港中大（深圳）邮箱，例如 name@link.cuhk.edu.cn'),3500);return}W.code=String(100000+Math.floor(Math.random()*900000));toast(L('Code sent to ','验证码已发送至 ')+W.email);wiz();setTimeout(()=>$('#wCode')?.focus(),50);return}
+ if(a==='check'){if(($('#wCode').value||'').trim()===W.code){W.verified=true;W.code=null;toast(L('Student ID verified ✓','学生身份已认证 ✓'));wiz()}else toast(L('That code doesn’t match. Try again.','验证码不正确，请重试。'));return}
+ if(a==='finish'){
+  const p={...W};delete p.mode;delete p.code;
+  if(W.mode==='new'||p.name!==S.profile.name)p.nameZ=p.name;
+  if(W.mode==='new')p.since=new Date().toLocaleDateString('en-GB',{month:'short',year:'numeric'});
+  if(p.uni!=='cuhksz'){p.verified=false;p.college=''}
+  S.profile=p;saveProfile();if(lockU(S.scope))S.scope='district';
+  closeSheet();confetti();toast(W.mode==='new'?L('Welcome to UniLend, ','欢迎加入 UniLend，')+myName()+'!':L('Profile saved','资料已保存'));
+  if(location.hash==='#profile')render();else location.hash='#profile';
+ }
+}
+function resetSheet(){sheet(`<div class="pad"><h2>${L('Reset the demo?','重置演示？')}</h2><p class="mute" style="margin:0">${L('Clears rentals, chats, new listings, requests, saved items and profile changes, and goes back to the start. Language is kept.','清除租借、聊天、新发布、求租、收藏和资料修改，回到初始状态。语言设置保留。')}</p><div class="seg"><button class="btn" data-act="doreset">${L('Reset demo','重置演示')}</button><button class="btn ghost" data-act="close">${L('Cancel','取消')}</button></div><small>${L('Shortcut: tap the logo 5 times, or press Shift + R.','快捷方式：连点 Logo 5 次，或按 Shift + R。')}</small></div>`,true)}
+function resetDemo(){const lang=S.lang;try{Object.keys(localStorage).filter(k=>k.startsWith('unilend.')).forEach(k=>localStorage.removeItem(k));localStorage.setItem('unilend.lang',JSON.stringify(lang))}catch(e){}location.hash='#explore';location.reload()}
+function confetti(){try{if(matchMedia('(prefers-reduced-motion: reduce)').matches)return}catch(e){}const c=document.createElement('div');c.className='conf';c.setAttribute('aria-hidden','true');const cols=['#14B8A6','#FF7A59','#5CC6D6','#F4C95D','#0E9F9A','#FFB199'];c.innerHTML=Array.from({length:44},()=>`<i style="left:${(Math.random()*100).toFixed(1)}%;background:${cols[Math.floor(Math.random()*cols.length)]};--dx:${Math.round((Math.random()-.5)*180)}px;--rot:${Math.round(Math.random()*720-360)}deg;animation-delay:${(Math.random()*.35).toFixed(2)}s"></i>`).join('');document.body.appendChild(c);setTimeout(()=>c.remove(),2400)}
+
 /* ---------- shell ---------- */
 function sheet(html,small){$('#sheet').innerHTML=html;$('#sheetbox').classList.toggle('sm',!!small);$('#ov').hidden=false;document.body.style.overflow='hidden';$('#ov').scrollTop=0;$('#sheetbox .x').focus()}
 function closeSheet(){$('#ov').hidden=true;document.body.style.overflow=''}
-let tt;function toast(t){const e=$('#toast');e.textContent=t;e.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>e.classList.remove('on'),2600)}
+let tt;function toast(t,ms=2600){const e=$('#toast');e.textContent=t;e.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>e.classList.remove('on'),ms)}
 const VIEWS={explore:[vExplore,bindExplore],kits:[vKits,bindKits],lend:[vLend,bindLend],rentals:[vRentals,bindRentals],profile:[vProfile,bindProfile],alerts:[vAlerts,()=>{}],pitch:[vPitch,bindPitch]};
 function render(){
  const k=(location.hash||'#explore').slice(1), v=VIEWS[k]||VIEWS.explore;
@@ -960,13 +1094,21 @@ function render(){
  drawTop();
 }
 let lastKey='';
-function route(){const k=location.hash||'#explore';if(k==='#alerts')setTimeout(()=>{S.notes.forEach(n=>n.read=true);drawTop()},1500);render();if(k!==lastKey)window.scrollTo(0,0);lastKey=k}
+function route(){const k=location.hash||'#explore';if(k==='#alerts')setTimeout(()=>{S.notes.forEach(n=>n.read=true);drawTop()},1500);render();if(k!==lastKey){window.scrollTo(0,0);const v=$('#view');v.classList.remove('enter');void v.offsetWidth;v.classList.add('enter');setTimeout(()=>v.classList.remove('enter'),1000)}lastKey=k}
 addEventListener('hashchange',route);
 
+let taps=[];
 document.addEventListener('click',e=>{
  if(e.target===$('#ov')){closeSheet();return}
- const t=e.target.closest('[data-open],[data-scope],[data-eg],[data-cat],[data-hand],[data-minr],[data-act],[data-day],[data-rent],[data-pickup],[data-return],[data-buy],[data-task],[data-star],[data-kit],[data-unfriend],[data-canlend],[data-jump]');
+ if(e.target.closest('.brand')){const now=Date.now();taps=taps.filter(x=>now-x<2500);taps.push(now);if(taps.length>=5){taps=[];e.preventDefault();resetSheet();return}}
+ const t=e.target.closest('[data-open],[data-scope],[data-eg],[data-cat],[data-hand],[data-minr],[data-act],[data-day],[data-rent],[data-pickup],[data-return],[data-buy],[data-task],[data-star],[data-kit],[data-unfriend],[data-canlend],[data-jump],[data-fav],[data-wact],[data-wcolor],[data-wint]');
  if(!t)return;const d=t.dataset;
+ if(d.fav){e.preventDefault();e.stopPropagation();const id=+d.fav,on=!isFav(id);S.favs=on?[...S.favs,id]:S.favs.filter(x=>x!==id);store.set('favs',S.favs);
+  $$(`[data-fav="${id}"]`).forEach(b=>{b.classList.toggle('on',on);b.setAttribute('aria-pressed',on);if(b.classList.contains('fav-btn'))b.innerHTML=ico('heart')+' '+(on?L('Saved','已收藏'):L('Save','收藏'));else{b.classList.remove('pop');void b.offsetWidth;b.classList.add('pop')}});
+  toast(on?L('Saved to your profile','已收藏到个人资料'):L('Removed from saved','已取消收藏'));return}
+ if(d.wcolor){W.color=d.wcolor;wiz();return}
+ if(d.wint){const c=d.wint;W.interests=W.interests.includes(c)?W.interests.filter(x=>x!==c):[...W.interests,c];t.classList.toggle('on');return}
+ if(d.wact){wizAct(d.wact);return}
  if(d.jump){e.preventDefault();document.getElementById(d.jump)?.scrollIntoView({behavior:'smooth'});return}
  if(d.star){const box=t.closest('[data-rate]'),r=S.rentals.find(x=>x.id===box.dataset.rate);r.rated=+d.star;const it=ITEMS.find(x=>x.id===r.it);if(it){it.rv.unshift([+d.star,'Rated after a smooth rental.','顺利完成租借后的评分。',myName()]);it.rc++}toast(L('Thanks for rating!','感谢评分！'));render();return}
  if(d.pickup){pickupSheet(d.pickup);return}
@@ -975,7 +1117,7 @@ document.addEventListener('click',e=>{
  if(d.rent){S.active=d.rent;render();return}
  if(d.open){e.preventDefault();openItem(d.open);return}
  if(d.canlend){S.prefill=d.canlend;location.hash='#lend';return}
- if(d.scope){S.scope=d.scope;store.set('scope',S.scope);if(location.hash&&location.hash!=='#explore')location.hash='#explore';else render();return}
+ if(d.scope){if(lockU(d.scope)){S.profile.uni==='cuhksz'?joinSheet('edit',2):toast(L('Campus and college universes are for verified CUHK-Shenzhen students.','校园和书院圈层仅限认证的港中大（深圳）学生。'),3500);return}S.scope=d.scope;store.set('scope',S.scope);if(location.hash&&location.hash!=='#explore')location.hash='#explore';else render();return}
  if(d.eg){S.q=d.eg;$('#q').value=d.eg;S.f.sort='ai';$('#sort').value='ai';drawResults();return}
  if(d.cat){const c=S.f.cats,i=c.indexOf(d.cat);i<0?c.push(d.cat):c.splice(i,1);t.classList.toggle('on');drawResults();return}
  if(d.hand){S.f.hand=d.hand;$$('[data-hand]').forEach(b=>b.classList.toggle('on',b===t));drawResults();return}
@@ -985,11 +1127,15 @@ document.addEventListener('click',e=>{
   drawCal();return}
  if(d.task){const tk=S.tasks.find(x=>x.id===d.task);tk.done=d.res;toast(d.res==='ok'?L('Deposit released. Item is available again.','押金已退还，物品重新上架。'):L('Cleaning fee charged from the deposit.','已从押金中扣除清洁费。'));render();return}
  if(d.kit!==undefined){const k=KITS[+d.kit],a=S.arr;S.rentals.unshift({id:'k'+Date.now(),kit:k,a,b:Math.min(13,a+13),st:0,code:String(1000+Math.floor(Math.random()*9000)),box:'L-'+String(Math.floor(Math.random()*20)+1).padStart(2,'0'),dep:0,clean:0,p:5,rent:0,rated:0,msgs:[{w:'sys',e:k.e+' kit reserved (¥'+d.total+'). It will wait for you on '+day(a).toLocaleDateString('en-GB',{day:'numeric',month:'short'})+'.',z:k.z+'已预订（¥'+d.total+'），将于 '+day(a).toLocaleDateString('zh-CN',{month:'short',day:'numeric'})+' 等你取件。'},{w:'them',e:'Welcome to Shenzhen! Tell us your flight time and we’ll make sure the locker is ready.',z:'欢迎来到深圳！告诉我们你的航班时间，我们会提前备好储物柜。'}]});
-  S.active=S.rentals[0].id;note(k.e+' kit reserved. Locker code arrives on your arrival day.',k.z+'已预订，到达当天会收到取件码。','bag');toast(L('Kit reserved','用品包已预订'));location.hash='#rentals';return}
+  S.active=S.rentals[0].id;confetti();note(k.e+' kit reserved. Locker code arrives on your arrival day.',k.z+'已预订，到达当天会收到取件码。','bag');toast(L('Kit reserved','用品包已预订'));location.hash='#rentals';return}
  if(d.unfriend){S.friends=S.friends.filter(f=>f!==d.unfriend);store.set('friends',S.friends);render();return}
  const a=d.act;
  if(a==='close')closeSheet();
- else if(a==='lang'){S.lang=S.lang==='zh'?'en':'zh';store.set('lang',S.lang);const ov=!$('#ov').hidden;closeSheet();render();if(ov&&sel.id)openItem(sel.id)}
+ else if(a==='lang'){S.lang=S.lang==='zh'?'en':'zh';store.set('lang',S.lang);const wo=!!$('#wiz'),io=!!$('#cal');closeSheet();render();if(wo){sheet('<div class="pad" id="wiz"></div>',true);wiz()}else if(io&&sel.id)openItem(sel.id)}
+ else if(a==='editprofile')joinSheet('edit');
+ else if(a==='newprofile')joinSheet('new');
+ else if(a==='verify')joinSheet('edit',S.profile.uni==='cuhksz'?2:1);
+ else if(a==='doreset')resetDemo();
  else if(a==='pay')paySheet();
  else if(a==='confirm'){t.disabled=true;t.textContent=L('Processing…','处理中…');setTimeout(confirmPay,800)}
  else if(a==='buyok'){const r=S.rentals.find(x=>x.id===d.id);r.bought=true;r.st=4;r.rated=r.rated||0;r.msgs.push({w:'sys',e:'You bought it. Your deposit is released and the item is yours.',z:'购买成功。押金已退还，物品归你了。'});closeSheet();note('Purchase complete. Deposit released.','购买完成，押金已退还。','check');toast(L('It’s yours!','归你啦！'));render()}
@@ -998,9 +1144,9 @@ document.addEventListener('click',e=>{
  else if(a==='filters')$('#filters').classList.toggle('open');
  else if(a==='readall'){S.notes.forEach(n=>n.read=true);render()}
  else if(a==='reset'){S.f={max:60,dist:10,from:'',to:'',cats:[],hand:'any',minR:0,sort:'ai'};S.q='';render()}
- else if(a==='shuffle'){S.alias=ADJ[Math.floor(Math.random()*10)]+' '+ANI[Math.floor(Math.random()*10)]+' '+Math.floor(Math.random()*90+10);store.set('alias',S.alias);render()}
+ else if(a==='shuffle'){S.profile.alias=randAlias();saveProfile();render()}
 });
-document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('#ov').hidden)closeSheet();if(e.key==='Enter'&&e.target.dataset&&e.target.dataset.rent){S.active=e.target.dataset.rent;render()}});
+document.addEventListener('keydown',e=>{const typing=/INPUT|TEXTAREA|SELECT/.test(document.activeElement?.tagName||'');if(e.key==='R'&&e.shiftKey&&!typing&&!e.metaKey&&!e.ctrlKey){resetSheet();return}if(e.key==='Enter'&&e.target.dataset&&e.target.dataset.fav){e.target.click();return}if(e.key==='Escape'&&!$('#ov').hidden)closeSheet();if(e.key==='Enter'&&e.target.dataset&&e.target.dataset.rent){S.active=e.target.dataset.rent;render()}});
 route();
 }
 </script>
